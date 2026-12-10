@@ -208,6 +208,30 @@ def check_lenovo(state):
             print("Lenovo error:", e)
 
 
+# ---------- UPskill applications banner ----------
+def check_upskill(state):
+    from datetime import datetime, timezone
+    if datetime.now(timezone.utc).minute % 10 > 1:
+        return
+    try:
+        r = requests.get("https://upskill.pt/", headers=UA, timeout=20)
+        r.raise_for_status()
+    except Exception as e:
+        print("UPskill error:", e)
+        return
+    closed = "candidaturas encerradas" in r.text.lower()
+    key = hashlib.sha1(b"upskill-banner").hexdigest()[:12]
+    was_closed = state.get(key)
+    print("UPskill: banner closed =", closed)
+    if closed:
+        state[key] = True
+    elif was_closed:
+        notify("UPskill: check applications", "The 'applications closed' banner is gone. Applications may be open. Log in to the portal and check Cursos em Aberto.", "https://upskill.pt/")
+        state[key] = False
+    else:
+        print("UPskill: closed banner text not found yet")
+
+
 # ---------- Token renewal reminder (every 89 days) ----------
 TOKEN_START = "2026-11-21"
 
@@ -224,7 +248,8 @@ def check_token_reminder(state):
     if due <= now < due + timedelta(days=3) and not state.get(key):
         notify("Replace your token", "Your GitHub timer token expires tomorrow if you set it for 90 days. Make a new one and update it on cron-job.org.")
         state[key] = True
-      
+
+
 if not TOPIC:
     print("NTFY_TOPIC secret is missing")
     sys.exit(1)
@@ -235,5 +260,6 @@ check_alienware(state)
 check_amd(state)
 check_vaults(state)
 check_lenovo(state)
+check_upskill(state)
 check_token_reminder(state)
 save_state(state)
