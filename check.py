@@ -256,9 +256,6 @@ if not TOPIC:
 
 
 state = load_state()
-if not state.get("claude_test_1"):
-    notify("Test from Claude", "ntfy test: if you see this, alerts work.")
-    state["claude_test_1"] = True
 check_alienware(state)
 check_amd(state)
 check_vaults(state)
