@@ -219,17 +219,29 @@ def check_upskill(state):
     except Exception as e:
         print("UPskill error:", e)
         return
-    closed = "candidaturas encerradas" in r.text.lower()
+    text = r.text.lower()
     key = hashlib.sha1(b"upskill-banner").hexdigest()[:12]
-    was_closed = state.get(key)
-    print("UPskill: banner closed =", closed)
+    miss_key = hashlib.sha1(b"upskill-misses").hexdigest()[:12]
+    if "upskill" not in text:
+        print("UPskill: page does not look right, ignoring | status:", r.status_code, "| size:", len(r.text))
+        return
+    closed = "candidaturas encerradas" in text
+    print("UPskill: banner closed =", closed, "| size:", len(r.text))
     if closed:
         state[key] = True
-    elif was_closed:
-        notify("UPskill: check applications", "The 'applications closed' banner is gone. Applications may be open. Log in to the portal and check Cursos em Aberto.", "https://upskill.pt/")
-        state[key] = False
-    else:
+        state[miss_key] = 0
+        return
+    if not state.get(key):
         print("UPskill: closed banner text not found yet")
+        return
+    misses = int(state.get(miss_key, 0)) + 1
+    state[miss_key] = misses
+    snippet = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", r.text))[:200]
+    print("UPskill: banner missing", misses, "of 3 | snippet:", snippet)
+    if misses >= 3:
+        notify("UPskill: check applications", "The 'applications closed' banner has been gone for 3 checks in a row. Applications may be open. Log in to the portal and check Cursos em Aberto.", "https://upskill.pt/")
+        state[key] = False
+        state[miss_key] = 0
 
 
 # ---------- Token renewal reminder (every 89 days) ----------
