@@ -209,6 +209,19 @@ def check_lenovo(state):
 
 
 # ---------- UPskill applications banner ----------
+def upskill_debug(state, kind, r):
+    from datetime import datetime, timezone
+    html = re.sub(r"(?is)<(script|style).*?</\1>", " ", r.text)
+    visible = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).strip()
+    state["upskill_debug"] = {
+        "when": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "kind": kind,
+        "status": r.status_code,
+        "size": len(r.text),
+        "snippet": visible[:300],
+    }
+
+
 def check_upskill(state):
     from datetime import datetime, timezone
     if datetime.now(timezone.utc).minute % 10 > 1:
@@ -224,6 +237,7 @@ def check_upskill(state):
     miss_key = hashlib.sha1(b"upskill-misses").hexdigest()[:12]
     if "upskill" not in text:
         print("UPskill: page does not look right, ignoring | status:", r.status_code, "| size:", len(r.text))
+        upskill_debug(state, "odd page", r)
         return
     closed = "candidaturas encerradas" in text
     print("UPskill: banner closed =", closed, "| size:", len(r.text))
@@ -231,13 +245,13 @@ def check_upskill(state):
         state[key] = True
         state[miss_key] = 0
         return
+    upskill_debug(state, "banner missing", r)
     if not state.get(key):
         print("UPskill: closed banner text not found yet")
         return
     misses = int(state.get(miss_key, 0)) + 1
     state[miss_key] = misses
-    snippet = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", r.text))[:200]
-    print("UPskill: banner missing", misses, "of 3 | snippet:", snippet)
+    print("UPskill: banner missing", misses, "of 3")
     if misses >= 3:
         notify("UPskill: check applications", "The 'applications closed' banner has been gone for 3 checks in a row. Applications may be open. Log in to the portal and check Cursos em Aberto.", "https://upskill.pt/")
         state[key] = False
