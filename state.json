@@ -33,7 +33,7 @@
  "90ba3b760a99": false,
  "92b2fb37bea4": false,
  "9bac75b77b81": false,
- "aa59cc03cd23": 0,
+ "aa59cc03cd23": 1,
  "ae0e25a84a0c": true,
  "ae726d767dda": false,
  "b0dda067e67d": false,
@@ -57,9 +57,9 @@
  "fe83c207dd03": false,
  "upskill_debug": {
   "kind": "banner missing",
-  "size": 12107,
+  "size": 12186,
   "snippet": "One moment, please... Loader Please wait while your request is being verified...",
   "status": 200,
-  "when": "2026-12-15T08:01:16+00:00"
+  "when": "2026-12-15T10:20:58+00:00"
  }
 }
