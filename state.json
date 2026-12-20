@@ -62,11 +62,12 @@
  "fc2316f00cd5": false,
  "fca57ccdab0c": false,
  "fe83c207dd03": false,
+ "upskill_blocked": 1,
  "upskill_debug": {
-  "kind": "banner missing",
-  "size": 11896,
+  "kind": "bot check",
+  "size": 11942,
   "snippet": "One moment, please... Loader Please wait while your request is being verified...",
   "status": 200,
-  "when": "2026-12-20T04:31:17+00:00"
+  "when": "2026-12-20T06:10:52+00:00"
  }
 }
