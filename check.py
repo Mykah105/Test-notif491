@@ -235,6 +235,12 @@ def check_upskill(state):
     text = r.text.lower()
     key = hashlib.sha1(b"upskill-banner").hexdigest()[:12]
     miss_key = hashlib.sha1(b"upskill-misses").hexdigest()[:12]
+    challenged = "request is being verified" in text or "one moment, please" in text
+    if challenged:
+        state["upskill_blocked"] = int(state.get("upskill_blocked", 0)) + 1
+        print("UPskill: bot check page, ignoring | blocked so far:", state["upskill_blocked"])
+        upskill_debug(state, "bot check", r)
+        return
     if "upskill" not in text:
         print("UPskill: page does not look right, ignoring | status:", r.status_code, "| size:", len(r.text))
         upskill_debug(state, "odd page", r)
