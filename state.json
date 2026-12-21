@@ -64,12 +64,12 @@
  "fc2316f00cd5": false,
  "fca57ccdab0c": false,
  "fe83c207dd03": false,
- "upskill_blocked": 40,
+ "upskill_blocked": 41,
  "upskill_debug": {
   "kind": "bot check",
-  "size": 11932,
+  "size": 11942,
   "snippet": "One moment, please... Loader Please wait while your request is being verified...",
   "status": 200,
-  "when": "2026-12-21T20:31:24+00:00"
+  "when": "2026-12-21T21:41:02+00:00"
  }
 }
