@@ -64,6 +64,20 @@
  "fc2316f00cd5": false,
  "fca57ccdab0c": false,
  "fe83c207dd03": false,
+ "gamingbro": {
+  "a-fishermans-tale-2-14087": "available",
+  "back-4-blood-deluxe-edition-11141": "out",
+  "bright-memory-infinite-14081": "out",
+  "guardians-frontline-14075": "available",
+  "hellsweeper-vr-14078": "out",
+  "immortality-12938": "available",
+  "lego-star-wars-the-force-awakens-deluxe-edition-12891": "tomorrow",
+  "lego-the-incredibles-11673": "out",
+  "pocket-bravery-14079": "available",
+  "the-lego-movie-2-video-game-11676": "out",
+  "the-vale-shadow-of-the-crown-14085": "available",
+  "zona-origin-14077": "available"
+ },
  "upskill_blocked": 94,
  "upskill_debug": {
   "kind": "bot check",
