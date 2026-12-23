@@ -79,12 +79,12 @@
   "zona-origin-14077": "out"
  },
  "gamingbro_pending": {},
- "upskill_blocked": 98,
+ "upskill_blocked": 99,
  "upskill_debug": {
   "kind": "bot check",
-  "size": 12122,
+  "size": 12037,
   "snippet": "One moment, please... Loader Please wait while your request is being verified...",
   "status": 200,
-  "when": "2026-12-23T18:51:04+00:00"
+  "when": "2026-12-23T21:01:27+00:00"
  }
 }
