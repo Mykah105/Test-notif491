@@ -78,12 +78,12 @@
   "the-vale-shadow-of-the-crown-14085": "available",
   "zona-origin-14077": "out"
  },
- "upskill_blocked": 97,
+ "upskill_blocked": 98,
  "upskill_debug": {
   "kind": "bot check",
-  "size": 12022,
+  "size": 12122,
   "snippet": "One moment, please... Loader Please wait while your request is being verified...",
   "status": 200,
-  "when": "2026-12-23T16:01:39+00:00"
+  "when": "2026-12-23T18:51:04+00:00"
  }
 }
