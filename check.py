@@ -7,6 +7,12 @@ from urllib.parse import urljoin
 
 import requests
 
+try:
+    import gamingbro
+except Exception as e:
+    gamingbro = None
+    print("gamingbro module failed to load:", e)
+
 TOPIC = os.environ.get("NTFY_TOPIC", "")
 STATE_FILE = "state.json"
 UA = {"User-Agent": "Mozilla/5.0"}
@@ -264,56 +270,6 @@ def check_upskill(state):
         state[miss_key] = 0
 
 
-# ---------- GamingBro New Year giveaway ----------
-GB_URL = "https://gamingbro.com/en/new-year"
-
-
-def check_gamingbro(state):
-    from datetime import datetime, timezone
-    try:
-        r = requests.get(GB_URL, headers=LENOVO_HEADERS, timeout=20)
-        r.raise_for_status()
-    except Exception as e:
-        print("GamingBro error:", e)
-        return
-    games = {}
-    for m in re.finditer(r'<a\b[^>]*href="(?:https://gamingbro\.com)?/en/game/([^"#?/]+)"[^>]*>(.*?)</a>', r.text, re.S | re.I):
-        slug = m.group(1)
-        label = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", m.group(2))).lower()
-        if "out of stock" in label:
-            status = "out"
-        elif "more tomorrow" in label:
-            status = "tomorrow"
-        else:
-            status = "available"
-        games[slug] = status
-    if not games:
-        visible = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style).*?</\1>", " ", r.text))).strip()
-        print("GamingBro: no games found | size:", len(r.text))
-        state["gamingbro_debug"] = {
-            "when": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-            "status": r.status_code,
-            "size": len(r.text),
-            "snippet": visible[:300],
-        }
-        return
-    old = state.get("gamingbro")
-    if old is None:
-        state["gamingbro"] = games
-        print("GamingBro: now tracking", len(games), "games")
-        return
-    print("GamingBro:", len(games), "games |", sum(1 for s in games.values() if s == "available"), "in stock")
-    for slug, status in games.items():
-        name = re.sub(r"-\d+$", "", slug).replace("-", " ").title()
-        prev = old.get(slug)
-        if prev is None:
-            extra = " (currently out of stock)" if status == "out" else ""
-            notify("GamingBro: new game", f"{name} was added to the New Year giveaway{extra}", GB_URL)
-        elif status == "available" and prev != "available":
-            notify("GamingBro: back in stock", f"{name} is available again", GB_URL)
-        old[slug] = status
-
-
 # ---------- Token renewal reminder (every 89 days) ----------
 TOKEN_START = "2026-11-21"
 
@@ -343,6 +299,10 @@ check_amd(state)
 check_vaults(state)
 check_lenovo(state)
 check_upskill(state)
-check_gamingbro(state)
+if gamingbro:
+    try:
+        gamingbro.check(state, notify)
+    except Exception as e:
+        print("GamingBro crashed:", e)
 check_token_reminder(state)
 save_state(state)
