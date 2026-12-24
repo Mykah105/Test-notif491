@@ -78,7 +78,24 @@
   "the-vale-shadow-of-the-crown-14085": "available",
   "zona-origin-14077": "out"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "immortality-12938": [
+   "available",
+   1
+  ],
+  "lego-star-wars-the-force-awakens-deluxe-edition-12891": [
+   "available",
+   1
+  ],
+  "lego-the-incredibles-11673": [
+   "out",
+   1
+  ],
+  "pocket-bravery-14079": [
+   "available",
+   1
+  ]
+ },
  "upskill_blocked": 102,
  "upskill_debug": {
   "kind": "bot check",
