@@ -71,7 +71,7 @@
   "guardians-frontline-14075": "available",
   "hellsweeper-vr-14078": "out",
   "immortality-12938": "tomorrow",
-  "lego-star-wars-the-force-awakens-deluxe-edition-12891": "available",
+  "lego-star-wars-the-force-awakens-deluxe-edition-12891": "tomorrow",
   "lego-the-incredibles-11673": "out",
   "pocket-bravery-14079": "tomorrow",
   "the-lego-movie-2-video-game-11676": "out",
@@ -84,12 +84,7 @@
   "kind": "restock",
   "when": "2026-12-24T03:01:15+00:00"
  },
- "gamingbro_pending": {
-  "lego-star-wars-the-force-awakens-deluxe-edition-12891": [
-   "tomorrow",
-   1
-  ]
- },
+ "gamingbro_pending": {},
  "upskill_blocked": 110,
  "upskill_debug": {
   "kind": "bot check",
