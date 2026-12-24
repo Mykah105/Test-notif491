@@ -84,7 +84,12 @@
   "kind": "restock",
   "when": "2026-12-24T14:34:35+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "hellsweeper-vr-14078": [
+   "out",
+   1
+  ]
+ },
  "upskill_blocked": 121,
  "upskill_debug": {
   "kind": "bot check",
