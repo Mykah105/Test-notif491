@@ -84,7 +84,20 @@
   "kind": "restock",
   "when": "2026-12-24T14:34:35+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "immortality-12938": [
+   "available",
+   1
+  ],
+  "pocket-bravery-14079": [
+   "available",
+   1
+  ],
+  "zona-origin-14077": [
+   "available",
+   1
+  ]
+ },
  "upskill_blocked": 128,
  "upskill_debug": {
   "kind": "bot check",
