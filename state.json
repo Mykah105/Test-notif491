@@ -84,7 +84,12 @@
   "kind": "restock",
   "when": "2026-12-24T19:58:37+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "zona-origin-14077": [
+   "out",
+   1
+  ]
+ },
  "upskill_blocked": 128,
  "upskill_debug": {
   "kind": "bot check",
