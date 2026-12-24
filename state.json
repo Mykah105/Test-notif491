@@ -94,7 +94,12 @@
   "kind": "new",
   "when": "2026-12-24T20:40:52+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "the-vale-shadow-of-the-crown-14085": [
+   "tomorrow",
+   1
+  ]
+ },
  "upskill_blocked": 129,
  "upskill_debug": {
   "kind": "bot check",
