@@ -76,42 +76,25 @@
   "dungeons-3-11087": "available",
   "guardians-frontline-14075": "available",
   "hellsweeper-vr-14078": "out",
-  "immortality-12938": "tomorrow",
+  "immortality-12938": "available",
   "jazzpunk-directors-cut-14092": "available",
-  "lego-star-wars-the-force-awakens-deluxe-edition-12891": "tomorrow",
+  "lego-star-wars-the-force-awakens-deluxe-edition-12891": "available",
   "lego-the-incredibles-11673": "out",
   "mika-and-the-witchs-mountain-14091": "available",
   "nuclear-throne-11572": "available",
-  "pocket-bravery-14079": "tomorrow",
+  "pocket-bravery-14079": "available",
   "praetorians-hd-remaster-14089": "available",
   "the-lego-movie-2-video-game-11676": "out",
-  "the-vale-shadow-of-the-crown-14085": "tomorrow",
+  "the-vale-shadow-of-the-crown-14085": "available",
   "zona-origin-14077": "out"
  },
  "gamingbro_last_alert": {
-  "card": "",
-  "game": "Creatures Of Ava",
-  "kind": "new",
-  "when": "2026-12-24T20:40:52+00:00"
+  "card": "The Vale: Shadow of the Crown Common 1 ticket Activate by 30 Dec",
+  "game": "The Vale Shadow Of The Crown",
+  "kind": "restock",
+  "when": "2026-12-25T00:02:32+00:00"
  },
- "gamingbro_pending": {
-  "immortality-12938": [
-   "available",
-   1
-  ],
-  "lego-star-wars-the-force-awakens-deluxe-edition-12891": [
-   "available",
-   1
-  ],
-  "pocket-bravery-14079": [
-   "available",
-   1
-  ],
-  "the-vale-shadow-of-the-crown-14085": [
-   "available",
-   1
-  ]
- },
+ "gamingbro_pending": {},
  "upskill_blocked": 134,
  "upskill_debug": {
   "kind": "bot check",
