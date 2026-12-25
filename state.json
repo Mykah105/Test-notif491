@@ -94,7 +94,24 @@
   "kind": "restock",
   "when": "2026-12-25T14:31:18+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "commandos-2-hd-remaster-14090": [
+   "tomorrow",
+   1
+  ],
+  "deathbulge-battle-of-the-bands-14093": [
+   "tomorrow",
+   1
+  ],
+  "mika-and-the-witchs-mountain-14091": [
+   "tomorrow",
+   1
+  ],
+  "praetorians-hd-remaster-14089": [
+   "tomorrow",
+   1
+  ]
+ },
  "upskill_blocked": 156,
  "upskill_debug": {
   "kind": "bot check",
