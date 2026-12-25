@@ -94,7 +94,24 @@
   "kind": "new",
   "when": "2026-12-24T20:40:52+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "immortality-12938": [
+   "available",
+   1
+  ],
+  "lego-star-wars-the-force-awakens-deluxe-edition-12891": [
+   "available",
+   1
+  ],
+  "pocket-bravery-14079": [
+   "available",
+   1
+  ],
+  "the-vale-shadow-of-the-crown-14085": [
+   "available",
+   1
+  ]
+ },
  "upskill_blocked": 134,
  "upskill_debug": {
   "kind": "bot check",
