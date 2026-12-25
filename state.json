@@ -94,7 +94,12 @@
   "kind": "restock",
   "when": "2026-12-25T08:06:39+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "lego-star-wars-the-force-awakens-deluxe-edition-12891": [
+   "available",
+   1
+  ]
+ },
  "upskill_blocked": 149,
  "upskill_debug": {
   "kind": "bot check",
