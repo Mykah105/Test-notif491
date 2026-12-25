@@ -66,7 +66,7 @@
  "fe83c207dd03": false,
  "gamingbro": {
   "a-fishermans-tale-2-14087": "available",
-  "back-4-blood-deluxe-edition-11141": "available",
+  "back-4-blood-deluxe-edition-11141": "out",
   "backpack-hero-13325": "available",
   "bright-memory-infinite-14081": "out",
   "commandos-2-hd-remaster-14090": "available",
@@ -94,12 +94,7 @@
   "kind": "restock",
   "when": "2026-12-25T14:31:18+00:00"
  },
- "gamingbro_pending": {
-  "back-4-blood-deluxe-edition-11141": [
-   "out",
-   1
-  ]
- },
+ "gamingbro_pending": {},
  "upskill_blocked": 153,
  "upskill_debug": {
   "kind": "bot check",
