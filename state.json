@@ -94,7 +94,24 @@
   "kind": "restock",
   "when": "2026-12-25T14:31:18+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "backpack-hero-13325": [
+   "tomorrow",
+   1
+  ],
+  "jazzpunk-directors-cut-14092": [
+   "tomorrow",
+   1
+  ],
+  "nuclear-throne-11572": [
+   "tomorrow",
+   1
+  ],
+  "the-vale-shadow-of-the-crown-14085": [
+   "tomorrow",
+   1
+  ]
+ },
  "upskill_blocked": 156,
  "upskill_debug": {
   "kind": "bot check",
