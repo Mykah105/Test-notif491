@@ -94,7 +94,12 @@
   "kind": "restock",
   "when": "2026-12-25T14:31:18+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "immortality-12938": [
+   "out",
+   1
+  ]
+ },
  "upskill_blocked": 154,
  "upskill_debug": {
   "kind": "bot check",
