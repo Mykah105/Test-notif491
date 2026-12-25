@@ -94,7 +94,20 @@
   "kind": "restock",
   "when": "2026-12-25T14:31:18+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "creatures-of-ava-14094": [
+   "tomorrow",
+   1
+  ],
+  "disciples-liberation-14088": [
+   "tomorrow",
+   1
+  ],
+  "dungeons-3-11087": [
+   "tomorrow",
+   1
+  ]
+ },
  "upskill_blocked": 159,
  "upskill_debug": {
   "kind": "bot check",
