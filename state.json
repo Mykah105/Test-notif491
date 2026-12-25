@@ -94,7 +94,12 @@
   "kind": "restock",
   "when": "2026-12-25T14:31:18+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "back-4-blood-deluxe-edition-11141": [
+   "out",
+   1
+  ]
+ },
  "upskill_blocked": 153,
  "upskill_debug": {
   "kind": "bot check",
