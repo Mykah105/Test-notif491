@@ -94,7 +94,16 @@
   "kind": "restock",
   "when": "2026-12-25T00:02:32+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "immortality-12938": [
+   "available",
+   1
+  ],
+  "lego-star-wars-the-force-awakens-deluxe-edition-12891": [
+   "available",
+   1
+  ]
+ },
  "upskill_blocked": 142,
  "upskill_debug": {
   "kind": "bot check",
