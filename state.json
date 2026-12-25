@@ -76,7 +76,7 @@
   "dungeons-3-11087": "available",
   "guardians-frontline-14075": "available",
   "hellsweeper-vr-14078": "out",
-  "immortality-12938": "available",
+  "immortality-12938": "tomorrow",
   "jazzpunk-directors-cut-14092": "available",
   "lego-star-wars-the-force-awakens-deluxe-edition-12891": "tomorrow",
   "lego-the-incredibles-11673": "out",
@@ -94,12 +94,7 @@
   "kind": "restock",
   "when": "2026-12-25T00:02:32+00:00"
  },
- "gamingbro_pending": {
-  "immortality-12938": [
-   "tomorrow",
-   1
-  ]
- },
+ "gamingbro_pending": {},
  "upskill_blocked": 137,
  "upskill_debug": {
   "kind": "bot check",
