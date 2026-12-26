@@ -67,7 +67,7 @@
  "gamingbro": {
   "a-fishermans-tale-2-14087": "available",
   "back-4-blood-deluxe-edition-11141": "out",
-  "backpack-hero-13325": "available",
+  "backpack-hero-13325": "tomorrow",
   "bright-memory-infinite-14081": "out",
   "commandos-2-hd-remaster-14090": "out",
   "creatures-of-ava-14094": "available",
@@ -77,11 +77,11 @@
   "guardians-frontline-14075": "available",
   "hellsweeper-vr-14078": "out",
   "immortality-12938": "out",
-  "jazzpunk-directors-cut-14092": "available",
+  "jazzpunk-directors-cut-14092": "tomorrow",
   "lego-star-wars-the-force-awakens-deluxe-edition-12891": "out",
   "lego-the-incredibles-11673": "out",
   "mika-and-the-witchs-mountain-14091": "available",
-  "nuclear-throne-11572": "available",
+  "nuclear-throne-11572": "tomorrow",
   "pocket-bravery-14079": "out",
   "praetorians-hd-remaster-14089": "out",
   "the-lego-movie-2-video-game-11676": "out",
@@ -94,20 +94,7 @@
   "kind": "restock",
   "when": "2026-12-26T12:12:30+00:00"
  },
- "gamingbro_pending": {
-  "backpack-hero-13325": [
-   "tomorrow",
-   1
-  ],
-  "jazzpunk-directors-cut-14092": [
-   "tomorrow",
-   1
-  ],
-  "nuclear-throne-11572": [
-   "tomorrow",
-   1
-  ]
- },
+ "gamingbro_pending": {},
  "kinguin_cp2077": {
   "currency": "USD",
   "last": 15.77,
