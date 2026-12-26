@@ -94,7 +94,12 @@
   "kind": "restock",
   "when": "2026-12-26T00:02:30+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "the-vale-shadow-of-the-crown-14085": [
+   "out",
+   1
+  ]
+ },
  "upskill_blocked": 162,
  "upskill_debug": {
   "kind": "bot check",
