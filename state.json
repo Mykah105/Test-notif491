@@ -114,7 +114,7 @@
      "n\",\"name\":\"Nextuin\"}},{\"@type\":\"Offer\",\"price\":\"14.33\",\"priceCurrency\":\"E",
      "ignedHint\\\":\\\"Use a minus sign to lower prices, e.g. -1.50.\\\",\\\"roundingLabel\\"
     ],
-    "size": 830087,
+    "size": 830088,
     "status": 200,
     "text": "Cyberpunk 2077 Steam Altergift | Buy cheap on Kinguin.net svg]:fill-background-surface-primary lg:hidden\" aria-disabled=\"false\" aria-busy=\"false\" aria-label=\"Menu\" aria-expanded=\"false\"> a]:px-3 [&>a]:font-[700] [&>a]:text-primary-kinguin-brand\"> svg]:text-base [&>svg]:text-icon-dark duration-200 self-stretch rounded-xl border border-border-default px-4 py-3 items-center bg-background-surface-prim"
    },
@@ -125,11 +125,11 @@
     "raw_price_hits": [],
     "size": 434,
     "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;b1c83017&#46;1798255474&#46;5ee01a8e https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;b1c83017&#46;1798255474&#46;5ee01a8e"
+    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;8f15d617&#46;1798255601&#46;3c61f93d https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;8f15d617&#46;1798255601&#46;3c61f93d"
    }
   ],
   "tried": "reader: HTTP 200 no price; direct: HTTP 403",
-  "when": "2026-12-26T03:24:33+00:00"
+  "when": "2026-12-26T03:26:38+00:00"
  },
  "upskill_blocked": 166,
  "upskill_debug": {
