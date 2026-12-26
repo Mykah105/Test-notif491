@@ -124,21 +124,32 @@
   "attempts": [
    {
     "name": "reader",
-    "offers": [],
-    "size": 176,
-    "status": 401,
-    "text": "AuthenticationRequiredError: You have been blocked from performing anonymous queries: suspicious activities were observed previously from your IP address. Please authenticate."
+    "offers": [
+     {
+      "cur": "EUR",
+      "price": 14.18,
+      "seller": "Nextuin"
+     },
+     {
+      "cur": "EUR",
+      "price": 14.33,
+      "seller": "KENTO"
+     }
+    ],
+    "size": 834103,
+    "status": 200,
+    "text": "Cyberpunk 2077 Steam Altergift | Buy cheap on Kinguin.net svg]:fill-background-surface-primary lg:hidden\" aria-disabled=\"false\" aria-busy=\"false\" aria-label=\"Menu\" aria-expanded=\"false\"> a]:px-3 [&>a]:font-[700] [&>a]:text-primary-kinguin-brand\"> svg]:text-base [&>svg]:text-icon-dark duration-200 se"
    },
    {
     "name": "direct",
     "offers": [],
-    "size": 432,
+    "size": 434,
     "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;4a7cb17&#46;1798310484&#46;68c3eb9e https&#58;&#47;&#47;errors&#46;edgesuite&#4"
+    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;846d3e17&#46;1798311068&#46;81f981e6 https&#58;&#47;&#47;errors&#46;edgesuite&#"
    }
   ],
-  "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-26T18:41:24+00:00"
+  "tried": "reader: HTTP 200 no price; direct: HTTP 403",
+  "when": "2026-12-26T18:51:05+00:00"
  },
  "upskill_blocked": 182,
  "upskill_debug": {
