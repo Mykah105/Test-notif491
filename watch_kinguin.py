@@ -4,8 +4,10 @@ from datetime import datetime, timezone
 import requests
 
 URL = "https://www.kinguin.net/category/64382/cyberpunk-2077-steam-altergift"
-START_LIMIT = 14.18
+READER = "https://r.jina.ai/" + URL
+START_LIMITS = {"EUR": 14.18}
 CONFIRM_CHECKS = 2
+SYMBOLS = {"€": "EUR", "$": "USD", "£": "GBP"}
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
@@ -17,22 +19,24 @@ def _clean(html):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).strip()
 
 
-def find_price(html):
-    patterns = [
-        r'product:price:amount["\'][^>]*content=["\']([0-9]+(?:[.,][0-9]+)?)',
+def find_price(text):
+    meta = [
+        r'product:price:amount["\']?[^>\n]*?content=["\']([0-9]+(?:[.,][0-9]+)?)',
         r'content=["\']([0-9]+(?:[.,][0-9]+)?)["\'][^>]*product:price:amount',
+        r'product:price:amount:\s*([0-9]+(?:[.,][0-9]+)?)',
     ]
-    for p in patterns:
-        m = re.search(p, html, re.I)
+    for p in meta:
+        m = re.search(p, text, re.I)
         if m:
-            return float(m.group(1).replace(",", "."))
+            return float(m.group(1).replace(",", ".")), "EUR"
+    m = re.search(r"([€$£])\s?([0-9]+(?:[.,][0-9]{2}))\s*-\s?\d{1,2}\s?%", text)
+    if m:
+        return float(m.group(2).replace(",", ".")), SYMBOLS[m.group(1)]
     return None
 
 
-def _debug(state, now, r, error=None):
-    entry = {"when": now}
-    if error:
-        entry["error"] = error[:200]
+def _debug(state, now, r, note):
+    entry = {"when": now, "tried": note[:300]}
     if r is not None:
         visible = _clean(re.sub(r"(?is)<(script|style).*?</\1>", " ", r.text))
         entry.update({"status": r.status_code, "size": len(r.text), "snippet": visible[:300]})
@@ -41,36 +45,46 @@ def _debug(state, now, r, error=None):
 
 def check(state, notify):
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    try:
-        r = requests.get(URL, headers=HEADERS, timeout=20)
-    except Exception as e:
-        print("Kinguin error:", e)
-        _debug(state, now, None, error=str(e))
+    attempts = []
+    found = None
+    last = None
+    for name, url, hdrs in (("reader", READER, {"Accept": "text/plain"}), ("direct", URL, HEADERS)):
+        try:
+            r = requests.get(url, headers=hdrs, timeout=30)
+        except Exception as e:
+            attempts.append(f"{name}: {str(e)[:80]}")
+            continue
+        last = r
+        attempts.append(f"{name}: HTTP {r.status_code}")
+        if r.status_code == 200:
+            found = find_price(r.text)
+            if found:
+                attempts[-1] += " ok"
+                break
+            attempts[-1] += " no price"
+    if not found:
+        note = "; ".join(attempts)
+        print("Kinguin: no price |", note)
+        _debug(state, now, last, note)
         return
-    if r.status_code != 200:
-        print("Kinguin: HTTP", r.status_code, "| size:", len(r.text))
-        _debug(state, now, r)
-        return
-    price = find_price(r.text)
-    if price is None:
-        print("Kinguin: price not found | size:", len(r.text))
-        _debug(state, now, r)
-        return
+    price, cur = found
     state.pop("kinguin_debug", None)
-    data = state.setdefault("kinguin_cp2077", {"limit": START_LIMIT})
-    limit = float(data.get("limit", START_LIMIT))
-    data["last"] = price
-    data["when"] = now
-    print("Kinguin: price", price, "| alert below", limit)
+    data = state.setdefault("kinguin_cp2077", {})
+    limits = data.setdefault("limits", {})
+    if cur not in limits:
+        limits[cur] = START_LIMITS.get(cur, price)
+    limit = float(limits[cur])
+    data.update({"last": price, "currency": cur, "when": now, "via": attempts[-1].split(":")[0]})
+    print("Kinguin: price", price, cur, "| alert below", limit)
     if price < limit - 0.004:
         p = data.get("pending")
-        if p and abs(p[0] - price) < 0.005:
-            p[1] += 1
+        if p and p[0] == cur and abs(p[1] - price) < 0.005:
+            p[2] += 1
         else:
-            p = data["pending"] = [price, 1]
-        if p[1] >= CONFIRM_CHECKS:
-            data["limit"] = price
+            p = data["pending"] = [cur, price, 1]
+        if p[2] >= CONFIRM_CHECKS:
+            limits[cur] = price
             data.pop("pending", None)
-            notify("Kinguin: lower price", f"Cyberpunk 2077 (Steam Altergift) is now {price:.2f} EUR (was {limit:.2f})", URL)
+            notify("Kinguin: lower price", f"Cyberpunk 2077 (Steam Altergift) is now {price:.2f} {cur} (was {limit:.2f})", URL)
     else:
         data.pop("pending", None)
