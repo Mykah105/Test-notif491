@@ -104,6 +104,42 @@
   "via": "reader",
   "when": "2026-12-26T04:32:31+00:00"
  },
+ "kinguin_debug": {
+  "attempts": [
+   {
+    "has_meta": false,
+    "name": "reader",
+    "numbers": [
+     " Altergift Offer from Nextuin 99.61% Superb rating svg]:w-3.5 [&>",
+     "ts Other Offers ( 2 ) Nextuin 99.61% Superb rating Lowest offer B",
+     "ng Lowest offer Buy now KENTO 95.07% Good rating With KING's Pass",
+     "ext-black\" style=\"color:oklch(27.27% 0 0)\" tabindex=\"0\" role=\"but"
+    ],
+    "raw_price_hits": [
+     "ft\",\"offers\":{\"@type\":\"AggregateOffer\",\"price\":\"14.18\",\"priceCurrency\":\"E",
+     "/schema.org/InStock\",\"offerCount\":2,\"lowPrice\":\"14.18\",\"highPrice\":\"14.33",
+     ",\"offerCount\":2,\"lowPrice\":\"14.18\",\"highPrice\":\"14.33\",\"offers\":[{\"@type\"",
+     "ce\":\"14.33\",\"offers\":[{\"@type\":\"Offer\",\"price\":\"14.18\",\"priceCurrency\":\"E",
+     "n\",\"name\":\"Nextuin\"}},{\"@type\":\"Offer\",\"price\":\"14.33\",\"priceCurrency\":\"E",
+     "ignedHint\\\":\\\"Use a minus sign to lower prices, e.g. -1.50.\\\",\\\"roundingLabel\\"
+    ],
+    "size": 830040,
+    "status": 200,
+    "text": "Cyberpunk 2077 Steam Altergift | Buy cheap on Kinguin.net svg]:fill-background-surface-primary lg:hidden\" aria-disabled=\"false\" aria-busy=\"false\" aria-label=\"Menu\" aria-expanded=\"false\"> a]:px-3 [&>a]:font-[700] [&>a]:text-primary-kinguin-brand\"> svg]:text-base [&>svg]:text-icon-dark duration-200 self-stretch rounded-xl border border-border-default px-4 py-3 items-center bg-background-surface-prim"
+   },
+   {
+    "has_meta": false,
+    "name": "direct",
+    "numbers": [],
+    "raw_price_hits": [],
+    "size": 434,
+    "status": 403,
+    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;69ec3817&#46;1798259677&#46;5a092f69 https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;69ec3817&#46;1798259677&#46;5a092f69"
+   }
+  ],
+  "tried": "reader: HTTP 200 no price; direct: HTTP 403",
+  "when": "2026-12-26T04:34:35+00:00"
+ },
  "upskill_blocked": 169,
  "upskill_debug": {
   "kind": "bot check",
