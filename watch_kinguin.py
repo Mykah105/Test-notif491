@@ -16,6 +16,7 @@ HEADERS = {
 }
 CUR = r"(€|\$|£|EUR|USD|GBP)"
 NUM = r"([0-9]+(?:[.,][0-9]{2}))"
+OFFER_RE = re.compile(r'"@type"\s*:\s*"Offer"\s*,\s*"price"\s*:\s*"?([0-9]+(?:[.,][0-9]+)?)"?\s*,\s*"priceCurrency"\s*:\s*"([A-Za-z]{3})"')
 
 
 def _plain(md):
@@ -26,47 +27,66 @@ def _plain(md):
     return re.sub(r"\s+", " ", md).strip()
 
 
+def find_offers(html):
+    offers = []
+    seen = set()
+    matches = list(OFFER_RE.finditer(html))
+    for i, m in enumerate(matches):
+        end = matches[i + 1].start() if i + 1 < len(matches) else m.end() + 600
+        seller = re.search(r'"name"\s*:\s*"([^"]+)"', html[m.end():min(end, m.end() + 600)])
+        name = seller.group(1) if seller else None
+        price = float(m.group(1).replace(",", "."))
+        key = (name, price)
+        if key in seen:
+            continue
+        seen.add(key)
+        offers.append({"seller": name, "price": price, "cur": m.group(2).upper()})
+    return offers
+
+
+def is_pass(name, plain):
+    if not name:
+        return False
+    pat = re.escape(name) + r"\W{0,12}[0-9]+(?:[.,][0-9]+)?%\s*\w+\s+rating\s+With KING.s Pass"
+    return re.search(pat, plain, re.I) is not None
+
+
 def find_price(text):
+    plain = _plain(text)
+    offers = find_offers(text)
+    for o in offers:
+        o["pass"] = is_pass(o["seller"], plain)
+    normal = [o for o in offers if not o["pass"]]
+    if normal:
+        best = min(normal, key=lambda o: o["price"])
+        return best["price"], best["cur"], offers
     meta = [
         r'product:price:amount["\']?[^>\n]*?content=["\']([0-9]+(?:[.,][0-9]+)?)',
         r'content=["\']([0-9]+(?:[.,][0-9]+)?)["\'][^>]*product:price:amount',
         r'product:price:amount:\s*([0-9]+(?:[.,][0-9]+)?)',
     ]
-    for p in meta:
-        m = re.search(p, text, re.I)
+    if not offers:
+        for p in meta:
+            m = re.search(p, text, re.I)
+            if m:
+                return float(m.group(1).replace(",", ".")), "EUR", []
+        m = re.search(CUR + r"\s?" + NUM + r"\s*-\s?\d{1,2}\s?%", plain)
         if m:
-            return float(m.group(1).replace(",", ".")), "EUR"
-    plain = _plain(text)
-    m = re.search(CUR + r"\s?" + NUM + r"\s*-\s?\d{1,2}\s?%", plain)
-    if m:
-        return float(m.group(2).replace(",", ".")), SYMBOLS[m.group(1)]
-    m = re.search(NUM + r"\s?" + CUR + r"\s*-\s?\d{1,2}\s?%", plain)
-    if m:
-        return float(m.group(1).replace(",", ".")), SYMBOLS[m.group(2)]
+            return float(m.group(2).replace(",", ".")), SYMBOLS[m.group(1)], []
+        m = re.search(NUM + r"\s?" + CUR + r"\s*-\s?\d{1,2}\s?%", plain)
+        if m:
+            return float(m.group(1).replace(",", ".")), SYMBOLS[m.group(2)], []
     return None
 
 
 def _describe(name, r):
     plain = _plain(r.text)
-    nums = []
-    for m in re.finditer(r"[0-9]+[.,][0-9]{2}\b", plain):
-        s = max(0, m.start() - 30)
-        nums.append(plain[s:m.end() + 30])
-        if len(nums) >= 8:
-            break
-    raw_hits = []
-    for m in re.finditer(r"(?i)(price|amount)[^<>\n]{0,40}?[0-9]+[.,][0-9]{2}", r.text):
-        raw_hits.append(r.text[max(0, m.start() - 40):m.end() + 20][:160])
-        if len(raw_hits) >= 6:
-            break
     return {
         "name": name,
         "status": r.status_code,
         "size": len(r.text),
-        "text": plain[:400],
-        "numbers": nums,
-        "raw_price_hits": raw_hits,
-        "has_meta": "product:price:amount" in r.text,
+        "text": plain[:300],
+        "offers": find_offers(r.text)[:6],
     }
 
 
@@ -95,14 +115,14 @@ def check(state, notify):
         print("Kinguin: no price |", note)
         state["kinguin_debug"] = {"when": now, "tried": note[:300], "attempts": details}
         return
-    price, cur = found
+    price, cur, offers = found
     state.pop("kinguin_debug", None)
     data = state.setdefault("kinguin_cp2077", {})
     limits = data.setdefault("limits", {})
     if cur not in limits:
         limits[cur] = START_LIMITS.get(cur, price)
     limit = float(limits[cur])
-    data.update({"last": price, "currency": cur, "when": now, "via": attempts[-1].split(":")[0]})
+    data.update({"last": price, "currency": cur, "when": now, "via": attempts[-1].split(":")[0], "offers": offers})
     print("Kinguin: price", price, cur, "| alert below", limit)
     if price < limit - 0.004:
         p = data.get("pending")
