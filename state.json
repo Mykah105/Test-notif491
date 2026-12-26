@@ -118,27 +118,7 @@
   ],
   "offers_text": "Other Offers ( 2 ) Nextuin 99.62% Superb rating Lowest offer Buy now KENTO 95.05% Good rating With KING's Pass Buy now Lowest offer Buy now Product Rating 4.7 112 Votes Write a product review and claim a 5% discount for your next purchase! Add Product Review leozada133 September 20, 2025 0 The game ",
   "via": "reader",
-  "when": "2026-12-26T06:50:59+00:00"
- },
- "kinguin_debug": {
-  "attempts": [
-   {
-    "name": "reader",
-    "offers": [],
-    "size": 176,
-    "status": 401,
-    "text": "AuthenticationRequiredError: You have been blocked from performing anonymous queries: suspicious activities were observed previously from your IP address. Please authenticate."
-   },
-   {
-    "name": "direct",
-    "offers": [],
-    "size": 434,
-    "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;cccf5868&#46;1798268502&#46;3fea561d https&#58;&#47;&#47;errors&#46;edgesuite&#"
-   }
-  ],
-  "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-26T07:01:42+00:00"
+  "when": "2026-12-26T07:10:58+00:00"
  },
  "upskill_blocked": 172,
  "upskill_debug": {
