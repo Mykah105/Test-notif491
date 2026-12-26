@@ -7,16 +7,24 @@ URL = "https://www.kinguin.net/category/64382/cyberpunk-2077-steam-altergift"
 READER = "https://r.jina.ai/" + URL
 START_LIMITS = {"EUR": 14.18}
 CONFIRM_CHECKS = 2
-SYMBOLS = {"€": "EUR", "$": "USD", "£": "GBP"}
+SYMBOLS = {"€": "EUR", "$": "USD", "£": "GBP", "EUR": "EUR", "USD": "USD", "GBP": "GBP"}
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.9",
 }
+CUR = r"(€|\$|£|EUR|USD|GBP)"
+NUM = r"([0-9]+(?:[.,][0-9]{2}))"
 
 
 def _clean(html):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).strip()
+
+
+def _plain(md):
+    md = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", md)
+    md = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", md)
+    return re.sub(r"\s+", " ", md).strip()
 
 
 def find_price(text):
@@ -29,26 +37,30 @@ def find_price(text):
         m = re.search(p, text, re.I)
         if m:
             return float(m.group(1).replace(",", ".")), "EUR"
-    m = re.search(r"([€$£])\s?([0-9]+(?:[.,][0-9]{2}))\s*-\s?\d{1,2}\s?%", text)
+    plain = _plain(text)
+    m = re.search(CUR + r"\s?" + NUM + r"\s*-\s?\d{1,2}\s?%", plain)
     if m:
         return float(m.group(2).replace(",", ".")), SYMBOLS[m.group(1)]
+    m = re.search(NUM + r"\s?" + CUR + r"\s*-\s?\d{1,2}\s?%", plain)
+    if m:
+        return float(m.group(1).replace(",", ".")), SYMBOLS[m.group(2)]
     return None
 
 
 def _describe(name, r):
-    visible = _clean(re.sub(r"(?is)<(script|style).*?</\1>", " ", r.text))
-    prices = []
-    for m in re.finditer(r"[€$£]\s?[0-9]+[.,][0-9]{2}", r.text):
+    plain = _plain(re.sub(r"(?is)<(script|style).*?</\1>", " ", r.text))
+    nums = []
+    for m in re.finditer(r"[0-9]+[.,][0-9]{2}\b", plain):
         s = max(0, m.start() - 30)
-        prices.append(re.sub(r"\s+", " ", r.text[s:m.end() + 30]))
-        if len(prices) >= 6:
+        nums.append(plain[s:m.end() + 30])
+        if len(nums) >= 10:
             break
     return {
         "name": name,
         "status": r.status_code,
         "size": len(r.text),
-        "snippet": visible[:300],
-        "prices": prices,
+        "text": plain[:1200],
+        "numbers": nums,
         "has_meta": "product:price:amount" in r.text,
     }
 
