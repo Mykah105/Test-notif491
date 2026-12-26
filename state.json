@@ -94,7 +94,12 @@
   "kind": "restock",
   "when": "2026-12-26T00:02:30+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "the-vale-shadow-of-the-crown-14085": [
+   "available",
+   1
+  ]
+ },
  "kinguin_cp2077": {
   "currency": "EUR",
   "last": 14.18,
@@ -102,7 +107,7 @@
    "EUR": 14.18
   },
   "via": "reader",
-  "when": "2026-12-26T05:52:36+00:00"
+  "when": "2026-12-26T05:54:33+00:00"
  },
  "upskill_blocked": 170,
  "upskill_debug": {
