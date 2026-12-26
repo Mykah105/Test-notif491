@@ -83,7 +83,7 @@
   "mika-and-the-witchs-mountain-14091": "available",
   "nuclear-throne-11572": "available",
   "pocket-bravery-14079": "out",
-  "praetorians-hd-remaster-14089": "available",
+  "praetorians-hd-remaster-14089": "out",
   "the-lego-movie-2-video-game-11676": "out",
   "the-vale-shadow-of-the-crown-14085": "out",
   "zona-origin-14077": "out"
@@ -94,12 +94,7 @@
   "kind": "restock",
   "when": "2026-12-26T12:12:30+00:00"
  },
- "gamingbro_pending": {
-  "praetorians-hd-remaster-14089": [
-   "out",
-   1
-  ]
- },
+ "gamingbro_pending": {},
  "kinguin_cp2077": {
   "currency": "USD",
   "last": 15.77,
@@ -123,27 +118,7 @@
   ],
   "offers_text": "",
   "via": "reader",
-  "when": "2026-12-26T14:20:54+00:00"
- },
- "kinguin_debug": {
-  "attempts": [
-   {
-    "name": "reader",
-    "offers": [],
-    "size": 176,
-    "status": 401,
-    "text": "AuthenticationRequiredError: You have been blocked from performing anonymous queries: suspicious activities were observed previously from your IP address. Please authenticate."
-   },
-   {
-    "name": "direct",
-    "offers": [],
-    "size": 434,
-    "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;49951eb8&#46;1798296677&#46;72096df6 https&#58;&#47;&#47;errors&#46;edgesuite&#"
-   }
-  ],
-  "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-26T14:51:17+00:00"
+  "when": "2026-12-26T15:01:13+00:00"
  },
  "upskill_blocked": 181,
  "upskill_debug": {
