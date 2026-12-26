@@ -47,8 +47,13 @@ def find_offers(html):
 def is_pass(name, plain):
     if not name:
         return False
-    pat = re.escape(name) + r"\W{0,12}[0-9]+(?:[.,][0-9]+)?%\s*\w+\s+rating\s+With KING.s Pass"
+    pat = re.escape(name) + r"(?:(?!Buy now).){0,120}?With KING.s Pass"
     return re.search(pat, plain, re.I) is not None
+
+
+def offers_excerpt(plain):
+    i = plain.find("Other Offers")
+    return plain[i:i + 300] if i >= 0 else ""
 
 
 def find_price(text):
@@ -59,7 +64,7 @@ def find_price(text):
     normal = [o for o in offers if not o["pass"]]
     if normal:
         best = min(normal, key=lambda o: o["price"])
-        return best["price"], best["cur"], offers
+        return best["price"], best["cur"], offers, offers_excerpt(plain)
     meta = [
         r'product:price:amount["\']?[^>\n]*?content=["\']([0-9]+(?:[.,][0-9]+)?)',
         r'content=["\']([0-9]+(?:[.,][0-9]+)?)["\'][^>]*product:price:amount',
@@ -69,13 +74,13 @@ def find_price(text):
         for p in meta:
             m = re.search(p, text, re.I)
             if m:
-                return float(m.group(1).replace(",", ".")), "EUR", []
+                return float(m.group(1).replace(",", ".")), "EUR", [], ""
         m = re.search(CUR + r"\s?" + NUM + r"\s*-\s?\d{1,2}\s?%", plain)
         if m:
-            return float(m.group(2).replace(",", ".")), SYMBOLS[m.group(1)], []
+            return float(m.group(2).replace(",", ".")), SYMBOLS[m.group(1)], [], ""
         m = re.search(NUM + r"\s?" + CUR + r"\s*-\s?\d{1,2}\s?%", plain)
         if m:
-            return float(m.group(1).replace(",", ".")), SYMBOLS[m.group(2)], []
+            return float(m.group(1).replace(",", ".")), SYMBOLS[m.group(2)], [], ""
     return None
 
 
@@ -91,7 +96,10 @@ def _describe(name, r):
 
 
 def check(state, notify):
-    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    now_dt = datetime.now(timezone.utc)
+    if now_dt.minute % 10 > 1:
+        return
+    now = now_dt.isoformat(timespec="seconds")
     attempts = []
     details = []
     found = None
@@ -115,16 +123,17 @@ def check(state, notify):
         print("Kinguin: no price |", note)
         state["kinguin_debug"] = {"when": now, "tried": note[:300], "attempts": details}
         return
-    price, cur, offers = found
+    price, cur, offers, excerpt = found
     state.pop("kinguin_debug", None)
     data = state.setdefault("kinguin_cp2077", {})
     limits = data.setdefault("limits", {})
     if cur not in limits:
         limits[cur] = START_LIMITS.get(cur, price)
     limit = float(limits[cur])
-    data.update({"last": price, "currency": cur, "when": now, "via": attempts[-1].split(":")[0], "offers": offers})
-    print("Kinguin: price", price, cur, "| alert below", limit)
-    if price < limit - 0.004:
+    data.update({"last": price, "currency": cur, "when": now, "via": attempts[-1].split(":")[0], "offers": offers, "offers_text": excerpt})
+    tolerance = 0.004 if cur == "EUR" else limit * 0.01
+    print("Kinguin: price", price, cur, "| alert below", round(limit - tolerance, 2))
+    if price < limit - tolerance:
         p = data.get("pending")
         if p and p[0] == cur and abs(p[1] - price) < 0.005:
             p[2] += 1
