@@ -120,12 +120,32 @@
   "via": "reader",
   "when": "2026-12-26T06:50:59+00:00"
  },
- "upskill_blocked": 171,
+ "kinguin_debug": {
+  "attempts": [
+   {
+    "name": "reader",
+    "offers": [],
+    "size": 176,
+    "status": 401,
+    "text": "AuthenticationRequiredError: You have been blocked from performing anonymous queries: suspicious activities were observed previously from your IP address. Please authenticate."
+   },
+   {
+    "name": "direct",
+    "offers": [],
+    "size": 434,
+    "status": 403,
+    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;cccf5868&#46;1798268502&#46;3fea561d https&#58;&#47;&#47;errors&#46;edgesuite&#"
+   }
+  ],
+  "tried": "reader: HTTP 401; direct: HTTP 403",
+  "when": "2026-12-26T07:01:42+00:00"
+ },
+ "upskill_blocked": 172,
  "upskill_debug": {
   "kind": "bot check",
   "size": 12052,
   "snippet": "One moment, please... Loader Please wait while your request is being verified...",
   "status": 200,
-  "when": "2026-12-26T06:11:12+00:00"
+  "when": "2026-12-26T07:01:41+00:00"
  }
 }
