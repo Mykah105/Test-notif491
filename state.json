@@ -69,7 +69,7 @@
   "back-4-blood-deluxe-edition-11141": "out",
   "backpack-hero-13325": "tomorrow",
   "bright-memory-infinite-14081": "out",
-  "commandos-2-hd-remaster-14090": "available",
+  "commandos-2-hd-remaster-14090": "out",
   "creatures-of-ava-14094": "available",
   "deathbulge-battle-of-the-bands-14093": "available",
   "disciples-liberation-14088": "available",
@@ -94,12 +94,7 @@
   "kind": "restock",
   "when": "2026-12-26T00:02:30+00:00"
  },
- "gamingbro_pending": {
-  "commandos-2-hd-remaster-14090": [
-   "out",
-   1
-  ]
- },
+ "gamingbro_pending": {},
  "kinguin_cp2077": {
   "currency": "EUR",
   "last": 14.18,
