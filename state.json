@@ -100,22 +100,26 @@
    {
     "has_meta": false,
     "name": "reader",
-    "prices": [],
+    "numbers": [
+     " 205 Offer from ### Nextuin **99.61%**Superb rating -76% Buy now ",
+     "ther Offers (2) ### Nextuin **99.61%**Superb rating Lowest offer ",
+     "est offer Buy now ### KENTO **95.07%**Good rating With KING's Pas"
+    ],
     "size": 16736,
-    "snippet": "Title: Cyberpunk 2077 Steam Altergift | Buy cheap on Kinguin.net URL Source: https://www.kinguin.net/category/64382/cyberpunk-2077-steam-altergift Markdown Content: [![Image 1: Kinguin Icon](https://static.kinguin.net/marketplace/pp/2.112.0/_next/static/images/KinguinIcon.33a618f17d436225.svg)![Imag",
-    "status": 200
+    "status": 200,
+    "text": "Title: Cyberpunk 2077 Steam Altergift | Buy cheap on Kinguin.net URL Source: https://www.kinguin.net/category/64382/cyberpunk-2077-steam-altergift Markdown Content: Sign In ProductsNew & NoteworthyPrepaidsIn-Game ItemsSoftwareCS2 Cyberpunk 2077 Steam Altergift Cyberpunk 2077 Cyberpunk 2077 Steam Altergift # Cyberpunk 2077 Steam Altergift 4.7(112 Reviews) 205 Offer from ### Nextuin **99.61%**Superb rating -76% Buy now Final price may vary with taxes/service fee 2 offers from Trustpilot TrustScore **4.6** |127,578 reviews Can be activated in: Check restrictions Platform How to activate Edition Product Type More related products Important Make sure to check the activation details! This is a restricted product and it CANNOT be activated nor played in [Israel, Japan] Delivery time: up to 12h ## Other Offers (2) ### Nextuin **99.61%**Superb rating Lowest offer Buy now ### KENTO **95.07%**Good rating With KING's Pass Buy now Lowest offer Buy now ## You may also like * -19% Phantom Blade Zero PC Steam CD Key Other Steam With KING's Pass from Add to cart * -36% Call of Duty: Modern Warfare 4 PC Steam Altergift RoW Steam With KING's Pass from Add to cart * Grand Theft Box \u2013 Mystery Key Globa"
    },
    {
     "has_meta": false,
     "name": "direct",
-    "prices": [],
+    "numbers": [],
     "size": 434,
-    "snippet": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;9267cd17&#46;1798254999&#46;21c37251 https&#58;&#47;&#47;errors&#46;edgesuite&#",
-    "status": 403
+    "status": 403,
+    "text": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server.<P> Reference&#32;&#35;18&#46;240c3417&#46;1798255125&#46;b93cf08b <P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;240c3417&#46;1798255125&#46;b93cf08b</P> </BODY> </HTML>"
    }
   ],
   "tried": "reader: HTTP 200 no price; direct: HTTP 403",
-  "when": "2026-12-26T03:16:39+00:00"
+  "when": "2026-12-26T03:18:44+00:00"
  },
  "upskill_blocked": 166,
  "upskill_debug": {
