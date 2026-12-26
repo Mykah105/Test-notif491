@@ -96,49 +96,29 @@
  },
  "gamingbro_pending": {},
  "kinguin_cp2077": {
-  "currency": "USD",
-  "last": 15.77,
+  "currency": "EUR",
+  "last": 14.18,
   "limits": {
    "EUR": 14.18,
    "USD": 15.77
   },
   "offers": [
    {
-    "cur": "USD",
+    "cur": "EUR",
     "pass": false,
-    "price": 15.77,
+    "price": 14.18,
     "seller": "Nextuin"
    },
    {
-    "cur": "USD",
-    "pass": false,
-    "price": 15.94,
+    "cur": "EUR",
+    "pass": true,
+    "price": 14.33,
     "seller": "KENTO"
    }
   ],
-  "offers_text": "",
+  "offers_text": "Other Offers ( 2 ) Nextuin 99.62% Superb rating Lowest offer Buy now KENTO 95.05% Good rating With KING's Pass Buy now Lowest offer Buy now Product Rating 4.7 112 Votes Write a product review and claim a 5% discount for your next purchase! Add Product Review leozada133 September 20, 2025 0 The game ",
   "via": "reader",
-  "when": "2026-12-26T10:50:52+00:00"
- },
- "kinguin_debug": {
-  "attempts": [
-   {
-    "name": "reader",
-    "offers": [],
-    "size": 176,
-    "status": 401,
-    "text": "AuthenticationRequiredError: You have been blocked from performing anonymous queries: suspicious activities were observed previously from your IP address. Please authenticate."
-   },
-   {
-    "name": "direct",
-    "offers": [],
-    "size": 434,
-    "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;c700de17&#46;1798282898&#46;1781453c https&#58;&#47;&#47;errors&#46;edgesuite&#"
-   }
-  ],
-  "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-26T11:01:38+00:00"
+  "when": "2026-12-26T11:11:01+00:00"
  },
  "upskill_blocked": 176,
  "upskill_debug": {
