@@ -95,12 +95,12 @@
   "when": "2026-12-26T00:02:30+00:00"
  },
  "gamingbro_pending": {},
- "upskill_blocked": 165,
+ "upskill_blocked": 166,
  "upskill_debug": {
   "kind": "bot check",
-  "size": 12033,
+  "size": 12012,
   "snippet": "One moment, please... Loader Please wait while your request is being verified...",
   "status": 200,
-  "when": "2026-12-26T02:21:00+00:00"
+  "when": "2026-12-26T02:40:52+00:00"
  }
 }
