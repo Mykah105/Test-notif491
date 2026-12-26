@@ -1,4 +1,6 @@
+import glob
 import hashlib
+import importlib
 import json
 import os
 import re
@@ -288,6 +290,17 @@ def check_token_reminder(state):
         state[key] = True
 
 
+# ---------- Extra watchers: every watch_*.py file next to this script ----------
+def run_watchers(state):
+    here = os.path.dirname(os.path.abspath(__file__))
+    for path in sorted(glob.glob(os.path.join(here, "watch_*.py"))):
+        name = os.path.basename(path)[:-3]
+        try:
+            importlib.import_module(name).check(state, notify)
+        except Exception as e:
+            print(name, "crashed:", e)
+
+
 if not TOPIC:
     print("NTFY_TOPIC secret is missing")
     sys.exit(1)
@@ -304,5 +317,6 @@ if gamingbro:
         gamingbro.check(state, notify)
     except Exception as e:
         print("GamingBro crashed:", e)
+run_watchers(state)
 check_token_reminder(state)
 save_state(state)
