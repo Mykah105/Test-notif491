@@ -134,18 +134,18 @@
     "offers": [],
     "size": 434,
     "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;b1c83017&#46;1798293059&#46;670aa383 https&#58;&#47;&#47;errors&#46;edgesuite&#"
+    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;626c3817&#46;1798293692&#46;3272d40e https&#58;&#47;&#47;errors&#46;edgesuite&#"
    }
   ],
   "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-26T13:50:58+00:00"
+  "when": "2026-12-26T14:01:31+00:00"
  },
- "upskill_blocked": 179,
+ "upskill_blocked": 180,
  "upskill_debug": {
   "kind": "bot check",
-  "size": 12108,
+  "size": 12093,
   "snippet": "One moment, please... Loader Please wait while your request is being verified...",
   "status": 200,
-  "when": "2026-12-26T13:50:58+00:00"
+  "when": "2026-12-26T14:01:30+00:00"
  }
 }
