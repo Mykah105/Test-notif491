@@ -124,39 +124,28 @@
   "attempts": [
    {
     "name": "reader",
-    "offers": [
-     {
-      "cur": "EUR",
-      "price": 14.18,
-      "seller": "Nextuin"
-     },
-     {
-      "cur": "EUR",
-      "price": 14.33,
-      "seller": "KENTO"
-     }
-    ],
-    "size": 834053,
-    "status": 200,
-    "text": "Cyberpunk 2077 Steam Altergift | Buy cheap on Kinguin.net svg]:fill-background-surface-primary lg:hidden\" aria-disabled=\"false\" aria-busy=\"false\" aria-label=\"Menu\" aria-expanded=\"false\"> a]:px-3 [&>a]:font-[700] [&>a]:text-primary-kinguin-brand\"> svg]:text-base [&>svg]:text-icon-dark duration-200 se"
+    "offers": [],
+    "size": 176,
+    "status": 401,
+    "text": "AuthenticationRequiredError: You have been blocked from performing anonymous queries: suspicious activities were observed previously from your IP address. Please authenticate."
    },
    {
     "name": "direct",
     "offers": [],
     "size": 434,
     "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;6e951eb8&#46;1798291879&#46;6235e8b2 https&#58;&#47;&#47;errors&#46;edgesuite&#"
+    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;4c951eb8&#46;1798292468&#46;77b1d551 https&#58;&#47;&#47;errors&#46;edgesuite&#"
    }
   ],
-  "tried": "reader: HTTP 200 no price; direct: HTTP 403",
-  "when": "2026-12-26T13:31:17+00:00"
+  "tried": "reader: HTTP 401; direct: HTTP 403",
+  "when": "2026-12-26T13:41:08+00:00"
  },
- "upskill_blocked": 177,
+ "upskill_blocked": 178,
  "upskill_debug": {
   "kind": "bot check",
-  "size": 11977,
+  "size": 11982,
   "snippet": "One moment, please... Loader Please wait while your request is being verified...",
   "status": 200,
-  "when": "2026-12-26T11:20:48+00:00"
+  "when": "2026-12-26T13:41:07+00:00"
  }
 }
