@@ -136,7 +136,7 @@
       "seller": "KENTO"
      }
     ],
-    "size": 834039,
+    "size": 834036,
     "status": 200,
     "text": "Cyberpunk 2077 Steam Altergift | Buy cheap on Kinguin.net svg]:fill-background-surface-primary lg:hidden\" aria-disabled=\"false\" aria-busy=\"false\" aria-label=\"Menu\" aria-expanded=\"false\"> a]:px-3 [&>a]:font-[700] [&>a]:text-primary-kinguin-brand\"> svg]:text-base [&>svg]:text-icon-dark duration-200 se"
    },
@@ -145,18 +145,18 @@
     "offers": [],
     "size": 434,
     "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;706d3e17&#46;1798295478&#46;c1cefb73 https&#58;&#47;&#47;errors&#46;edgesuite&#"
+    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;cb403617&#46;1798296052&#46;3d61dd64 https&#58;&#47;&#47;errors&#46;edgesuite&#"
    }
   ],
   "tried": "reader: HTTP 200 no price; direct: HTTP 403",
-  "when": "2026-12-26T14:31:16+00:00"
+  "when": "2026-12-26T14:40:49+00:00"
  },
- "upskill_blocked": 180,
+ "upskill_blocked": 181,
  "upskill_debug": {
   "kind": "bot check",
-  "size": 12093,
+  "size": 11958,
   "snippet": "One moment, please... Loader Please wait while your request is being verified...",
   "status": 200,
-  "when": "2026-12-26T14:01:30+00:00"
+  "when": "2026-12-26T14:40:48+00:00"
  }
 }
