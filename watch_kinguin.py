@@ -35,27 +35,38 @@ def find_price(text):
     return None
 
 
-def _debug(state, now, r, note):
-    entry = {"when": now, "tried": note[:300]}
-    if r is not None:
-        visible = _clean(re.sub(r"(?is)<(script|style).*?</\1>", " ", r.text))
-        entry.update({"status": r.status_code, "size": len(r.text), "snippet": visible[:300]})
-    state["kinguin_debug"] = entry
+def _describe(name, r):
+    visible = _clean(re.sub(r"(?is)<(script|style).*?</\1>", " ", r.text))
+    prices = []
+    for m in re.finditer(r"[€$£]\s?[0-9]+[.,][0-9]{2}", r.text):
+        s = max(0, m.start() - 30)
+        prices.append(re.sub(r"\s+", " ", r.text[s:m.end() + 30]))
+        if len(prices) >= 6:
+            break
+    return {
+        "name": name,
+        "status": r.status_code,
+        "size": len(r.text),
+        "snippet": visible[:300],
+        "prices": prices,
+        "has_meta": "product:price:amount" in r.text,
+    }
 
 
 def check(state, notify):
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     attempts = []
+    details = []
     found = None
-    last = None
     for name, url, hdrs in (("reader", READER, {"Accept": "text/plain"}), ("direct", URL, HEADERS)):
         try:
             r = requests.get(url, headers=hdrs, timeout=30)
         except Exception as e:
             attempts.append(f"{name}: {str(e)[:80]}")
+            details.append({"name": name, "error": str(e)[:200]})
             continue
-        last = r
         attempts.append(f"{name}: HTTP {r.status_code}")
+        details.append(_describe(name, r))
         if r.status_code == 200:
             found = find_price(r.text)
             if found:
@@ -65,7 +76,7 @@ def check(state, notify):
     if not found:
         note = "; ".join(attempts)
         print("Kinguin: no price |", note)
-        _debug(state, now, last, note)
+        state["kinguin_debug"] = {"when": now, "tried": note[:300], "attempts": details}
         return
     price, cur = found
     state.pop("kinguin_debug", None)
