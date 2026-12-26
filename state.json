@@ -102,31 +102,7 @@
    "EUR": 14.18
   },
   "via": "reader",
-  "when": "2026-12-26T05:44:42+00:00"
- },
- "kinguin_debug": {
-  "attempts": [
-   {
-    "has_meta": false,
-    "name": "reader",
-    "numbers": [],
-    "raw_price_hits": [],
-    "size": 176,
-    "status": 401,
-    "text": "AuthenticationRequiredError: You have been blocked from performing anonymous queries: suspicious activities were observed previously from your IP address. Please authenticate."
-   },
-   {
-    "has_meta": false,
-    "name": "direct",
-    "numbers": [],
-    "raw_price_hits": [],
-    "size": 434,
-    "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;4c0f3417&#46;1798263999&#46;e283e8da https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;4c0f3417&#46;1798263999&#46;e283e8da"
-   }
-  ],
-  "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-26T05:46:39+00:00"
+  "when": "2026-12-26T05:48:39+00:00"
  },
  "upskill_blocked": 170,
  "upskill_debug": {
