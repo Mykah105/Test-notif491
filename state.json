@@ -115,11 +115,11 @@
     "numbers": [],
     "size": 434,
     "status": 403,
-    "text": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server.<P> Reference&#32;&#35;18&#46;240c3417&#46;1798255125&#46;b93cf08b <P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;240c3417&#46;1798255125&#46;b93cf08b</P> </BODY> </HTML>"
+    "text": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server.<P> Reference&#32;&#35;18&#46;25c83017&#46;1798255248&#46;c4c76482 <P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;25c83017&#46;1798255248&#46;c4c76482</P> </BODY> </HTML>"
    }
   ],
   "tried": "reader: HTTP 200 no price; direct: HTTP 403",
-  "when": "2026-12-26T03:18:44+00:00"
+  "when": "2026-12-26T03:20:47+00:00"
  },
  "upskill_blocked": 166,
  "upskill_debug": {
