@@ -29,20 +29,34 @@ def find_price(html):
     return None
 
 
+def _debug(state, now, r, error=None):
+    entry = {"when": now}
+    if error:
+        entry["error"] = error[:200]
+    if r is not None:
+        visible = _clean(re.sub(r"(?is)<(script|style).*?</\1>", " ", r.text))
+        entry.update({"status": r.status_code, "size": len(r.text), "snippet": visible[:300]})
+    state["kinguin_debug"] = entry
+
+
 def check(state, notify):
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     try:
         r = requests.get(URL, headers=HEADERS, timeout=20)
-        r.raise_for_status()
     except Exception as e:
         print("Kinguin error:", e)
+        _debug(state, now, None, error=str(e))
         return
-    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    if r.status_code != 200:
+        print("Kinguin: HTTP", r.status_code, "| size:", len(r.text))
+        _debug(state, now, r)
+        return
     price = find_price(r.text)
     if price is None:
-        visible = _clean(re.sub(r"(?is)<(script|style).*?</\1>", " ", r.text))
         print("Kinguin: price not found | size:", len(r.text))
-        state["kinguin_debug"] = {"when": now, "status": r.status_code, "size": len(r.text), "snippet": visible[:300]}
+        _debug(state, now, r)
         return
+    state.pop("kinguin_debug", None)
     data = state.setdefault("kinguin_cp2077", {"limit": START_LIMIT})
     limit = float(data.get("limit", START_LIMIT))
     data["last"] = price
