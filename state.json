@@ -94,7 +94,52 @@
   "kind": "restock",
   "when": "2026-12-25T14:31:18+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "backpack-hero-13325": [
+   "available",
+   1
+  ],
+  "commandos-2-hd-remaster-14090": [
+   "available",
+   1
+  ],
+  "creatures-of-ava-14094": [
+   "available",
+   1
+  ],
+  "deathbulge-battle-of-the-bands-14093": [
+   "available",
+   1
+  ],
+  "disciples-liberation-14088": [
+   "available",
+   1
+  ],
+  "dungeons-3-11087": [
+   "available",
+   1
+  ],
+  "jazzpunk-directors-cut-14092": [
+   "available",
+   1
+  ],
+  "mika-and-the-witchs-mountain-14091": [
+   "available",
+   1
+  ],
+  "nuclear-throne-11572": [
+   "available",
+   1
+  ],
+  "praetorians-hd-remaster-14089": [
+   "available",
+   1
+  ],
+  "the-vale-shadow-of-the-crown-14085": [
+   "available",
+   1
+  ]
+ },
  "upskill_blocked": 162,
  "upskill_debug": {
   "kind": "bot check",
