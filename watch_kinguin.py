@@ -5,6 +5,7 @@ import requests
 
 URL = "https://www.kinguin.net/category/64382/cyberpunk-2077-steam-altergift"
 READER = "https://r.jina.ai/" + URL
+READER_HEADERS = {"Accept": "text/plain", "X-Return-Format": "html", "X-No-Cache": "true"}
 START_LIMITS = {"EUR": 14.18}
 CONFIRM_CHECKS = 2
 SYMBOLS = {"€": "EUR", "$": "USD", "£": "GBP", "EUR": "EUR", "USD": "USD", "GBP": "GBP"}
@@ -17,11 +18,9 @@ CUR = r"(€|\$|£|EUR|USD|GBP)"
 NUM = r"([0-9]+(?:[.,][0-9]{2}))"
 
 
-def _clean(html):
-    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).strip()
-
-
 def _plain(md):
+    md = re.sub(r"(?is)<(script|style).*?</\1>", " ", md)
+    md = re.sub(r"<[^>]+>", " ", md)
     md = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", md)
     md = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", md)
     return re.sub(r"\s+", " ", md).strip()
@@ -48,19 +47,25 @@ def find_price(text):
 
 
 def _describe(name, r):
-    plain = _plain(re.sub(r"(?is)<(script|style).*?</\1>", " ", r.text))
+    plain = _plain(r.text)
     nums = []
     for m in re.finditer(r"[0-9]+[.,][0-9]{2}\b", plain):
         s = max(0, m.start() - 30)
         nums.append(plain[s:m.end() + 30])
-        if len(nums) >= 10:
+        if len(nums) >= 8:
+            break
+    raw_hits = []
+    for m in re.finditer(r"(?i)(price|amount)[^<>\n]{0,40}?[0-9]+[.,][0-9]{2}", r.text):
+        raw_hits.append(r.text[max(0, m.start() - 40):m.end() + 20][:160])
+        if len(raw_hits) >= 6:
             break
     return {
         "name": name,
         "status": r.status_code,
         "size": len(r.text),
-        "text": plain[:1200],
+        "text": plain[:400],
         "numbers": nums,
+        "raw_price_hits": raw_hits,
         "has_meta": "product:price:amount" in r.text,
     }
 
@@ -70,9 +75,9 @@ def check(state, notify):
     attempts = []
     details = []
     found = None
-    for name, url, hdrs in (("reader", READER, {"Accept": "text/plain"}), ("direct", URL, HEADERS)):
+    for name, url, hdrs in (("reader", READER, READER_HEADERS), ("direct", URL, HEADERS)):
         try:
-            r = requests.get(url, headers=hdrs, timeout=30)
+            r = requests.get(url, headers=hdrs, timeout=45)
         except Exception as e:
             attempts.append(f"{name}: {str(e)[:80]}")
             details.append({"name": name, "error": str(e)[:200]})
