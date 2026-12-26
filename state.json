@@ -96,29 +96,29 @@
  },
  "gamingbro_pending": {},
  "kinguin_cp2077": {
-  "currency": "USD",
-  "last": 15.77,
+  "currency": "EUR",
+  "last": 14.18,
   "limits": {
    "EUR": 14.18,
    "USD": 15.77
   },
   "offers": [
    {
-    "cur": "USD",
+    "cur": "EUR",
     "pass": false,
-    "price": 15.77,
+    "price": 14.18,
     "seller": "Nextuin"
    },
    {
-    "cur": "USD",
-    "pass": false,
-    "price": 15.94,
+    "cur": "EUR",
+    "pass": true,
+    "price": 14.33,
     "seller": "KENTO"
    }
   ],
-  "offers_text": "",
+  "offers_text": "Other Offers ( 2 ) Nextuin 99.62% Superb rating Lowest offer Buy now KENTO 95.06% Good rating With KING's Pass Buy now Lowest offer Buy now You may also like div:first-child>div:last-child]:opacity-100 duration-300 lg:hover:[&>div:last-child]:-translate-y-[2.75rem] bg-background-surface-primary lg:h",
   "via": "reader",
-  "when": "2026-12-26T11:40:50+00:00"
+  "when": "2026-12-26T11:51:00+00:00"
  },
  "upskill_blocked": 177,
  "upskill_debug": {
