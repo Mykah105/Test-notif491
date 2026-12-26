@@ -122,11 +122,11 @@
     "raw_price_hits": [],
     "size": 434,
     "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;636c3817&#46;1798261493&#46;e96c69a6 https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;636c3817&#46;1798261493&#46;e96c69a6"
+    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;88c83017&#46;1798261603&#46;b170a27c https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;88c83017&#46;1798261603&#46;b170a27c"
    }
   ],
   "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-26T05:04:53+00:00"
+  "when": "2026-12-26T05:06:43+00:00"
  },
  "upskill_blocked": 170,
  "upskill_debug": {
