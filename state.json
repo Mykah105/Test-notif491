@@ -96,13 +96,28 @@
  },
  "gamingbro_pending": {},
  "kinguin_cp2077": {
-  "currency": "EUR",
-  "last": 14.18,
+  "currency": "USD",
+  "last": 15.77,
   "limits": {
-   "EUR": 14.18
+   "EUR": 14.18,
+   "USD": 15.77
   },
+  "offers": [
+   {
+    "cur": "USD",
+    "pass": false,
+    "price": 15.77,
+    "seller": "Nextuin"
+   },
+   {
+    "cur": "USD",
+    "pass": false,
+    "price": 15.94,
+    "seller": "KENTO"
+   }
+  ],
   "via": "reader",
-  "when": "2026-12-26T06:31:04+00:00"
+  "when": "2026-12-26T06:32:43+00:00"
  },
  "upskill_blocked": 171,
  "upskill_debug": {
