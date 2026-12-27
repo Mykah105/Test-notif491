@@ -94,7 +94,20 @@
   "kind": "restock",
   "when": "2026-12-27T00:02:32+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "back-4-blood-deluxe-edition-11141": [
+   "available",
+   1
+  ],
+  "creatures-of-ava-14094": [
+   "available",
+   1
+  ],
+  "dungeons-3-11087": [
+   "available",
+   1
+  ]
+ },
  "kinguin_cp2077": {
   "currency": "USD",
   "last": 15.91,
