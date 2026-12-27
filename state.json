@@ -67,7 +67,7 @@
  "gamingbro": {
   "a-fishermans-tale-2-14087": "available",
   "back-4-blood-deluxe-edition-11141": "out",
-  "backpack-hero-13325": "available",
+  "backpack-hero-13325": "tomorrow",
   "bright-memory-infinite-14081": "out",
   "commandos-2-hd-remaster-14090": "out",
   "creatures-of-ava-14094": "available",
@@ -81,7 +81,7 @@
   "lego-star-wars-the-force-awakens-deluxe-edition-12891": "out",
   "lego-the-incredibles-11673": "out",
   "mika-and-the-witchs-mountain-14091": "available",
-  "nuclear-throne-11572": "available",
+  "nuclear-throne-11572": "tomorrow",
   "pocket-bravery-14079": "out",
   "praetorians-hd-remaster-14089": "out",
   "the-lego-movie-2-video-game-11676": "out",
@@ -95,11 +95,7 @@
   "when": "2026-12-27T00:02:32+00:00"
  },
  "gamingbro_pending": {
-  "backpack-hero-13325": [
-   "tomorrow",
-   1
-  ],
-  "nuclear-throne-11572": [
+  "the-vale-shadow-of-the-crown-14085": [
    "tomorrow",
    1
   ]
