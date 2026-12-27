@@ -104,33 +104,33 @@
   },
   "products": {
    "cp2077": {
-    "currency": "EUR",
+    "currency": "USD",
     "eur": 13.96,
-    "last": 13.96,
+    "last": 15.53,
     "offers": [
      {
-      "cur": "EUR",
-      "price": 13.96,
+      "cur": "USD",
+      "price": 15.53,
       "seller": "PossibleStore"
      },
      {
-      "cur": "EUR",
-      "price": 14.3,
+      "cur": "USD",
+      "price": 15.91,
       "seller": "Nextuin"
      },
      {
-      "cur": "EUR",
-      "price": 14.31,
+      "cur": "USD",
+      "price": 15.92,
       "seller": "VSS GAME"
      },
      {
-      "cur": "EUR",
-      "price": 14.33,
+      "cur": "USD",
+      "price": 15.94,
       "seller": "KENTO"
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T23:10:53+00:00"
+    "when": "2026-12-27T23:20:56+00:00"
    },
    "cp2077_eu": {
     "currency": "EUR",
@@ -169,18 +169,18 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T23:10:53+00:00"
+    "when": "2026-12-27T23:20:56+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-27T23:10:53+00:00"
+  "when": "2026-12-27T23:20:56+00:00"
  },
- "upskill_blocked": 209,
+ "upskill_blocked": 210,
  "upskill_debug": {
   "kind": "bot check",
-  "size": 12053,
+  "size": 11981,
   "snippet": "One moment, please... Loader Please wait while your request is being verified...",
   "status": 200,
-  "when": "2026-12-27T21:11:06+00:00"
+  "when": "2026-12-27T23:20:55+00:00"
  }
 }
