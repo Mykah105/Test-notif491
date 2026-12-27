@@ -130,44 +130,28 @@
   "attempts": [
    {
     "name": "reader",
-    "offers": [
-     {
-      "cur": "EUR",
-      "price": 14.31,
-      "seller": "VSS GAME"
-     },
-     {
-      "cur": "EUR",
-      "price": 14.3,
-      "seller": "Nextuin"
-     },
-     {
-      "cur": "EUR",
-      "price": 14.33,
-      "seller": "KENTO"
-     }
-    ],
-    "size": 842155,
-    "status": 200,
-    "text": "Cyberpunk 2077 Steam Altergift | Buy cheap on Kinguin.net svg]:fill-background-surface-primary lg:hidden\" aria-disabled=\"false\" aria-busy=\"false\" aria-label=\"Menu\" aria-expanded=\"false\"> a]:px-3 [&>a]:font-[700] [&>a]:text-primary-kinguin-brand\"> svg]:text-base [&>svg]:text-icon-dark duration-200 se"
+    "offers": [],
+    "size": 176,
+    "status": 401,
+    "text": "AuthenticationRequiredError: You have been blocked from performing anonymous queries: suspicious activities were observed previously from your IP address. Please authenticate."
    },
    {
     "name": "direct",
     "offers": [],
     "size": 434,
     "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;c5c83017&#46;1798344080&#46;41a22215 https&#58;&#47;&#47;errors&#46;edgesuite&#"
+    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;88d7c617&#46;1798344664&#46;2ef63b67 https&#58;&#47;&#47;errors&#46;edgesuite&#"
    }
   ],
-  "tried": "reader: HTTP 200 no price; direct: HTTP 403",
-  "when": "2026-12-27T04:01:19+00:00"
+  "tried": "reader: HTTP 401; direct: HTTP 403",
+  "when": "2026-12-27T04:11:04+00:00"
  },
- "upskill_blocked": 190,
+ "upskill_blocked": 191,
  "upskill_debug": {
   "kind": "bot check",
-  "size": 12007,
+  "size": 12118,
   "snippet": "One moment, please... Loader Please wait while your request is being verified...",
   "status": 200,
-  "when": "2026-12-27T02:41:07+00:00"
+  "when": "2026-12-27T04:11:04+00:00"
  }
 }
