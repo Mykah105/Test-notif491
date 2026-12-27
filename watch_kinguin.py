@@ -17,7 +17,8 @@ PRODUCTS = [
     },
 ]
 STATE_KEY = "kinguin_cp2077"
-START_LIMITS = {}
+PER_EUR = {"EUR": 1.0, "USD": 1.1125}
+TOLERANCE = 0.005
 READER_HEADERS = {"Accept": "text/plain", "X-Return-Format": "html", "X-No-Cache": "true"}
 CONFIRM_CHECKS = 2
 SYMBOLS = {"€": "EUR", "$": "USD", "£": "GBP", "EUR": "EUR", "USD": "USD", "GBP": "GBP"}
@@ -121,8 +122,12 @@ def fetch_product(state, prod, now):
         return None
     state.pop(debug_key, None)
     price, cur, offers = found
-    print("Kinguin", prod["id"], ": cheapest", price, cur, "via", via)
-    return {"prod": prod, "price": price, "cur": cur, "offers": offers, "via": via}
+    if cur not in PER_EUR:
+        print("Kinguin", prod["id"], ": unknown currency", cur)
+        return None
+    eur = round(price / PER_EUR[cur], 2)
+    print("Kinguin", prod["id"], ": cheapest", price, cur, "=", eur, "EUR via", via)
+    return {"prod": prod, "price": price, "cur": cur, "eur": eur, "offers": offers, "via": via}
 
 
 def check(state, notify):
@@ -148,31 +153,34 @@ def check(state, notify):
     data = state.setdefault(STATE_KEY, {})
     data.pop("pass_sellers", None)
     data.pop("offers_text", None)
+    if not data.get("unified"):
+        data["unified"] = True
+        data["limits"] = {"EUR": 15.0}
+        data.pop("pending", None)
     per = data.setdefault("products", {})
     for res in results:
-        per[res["prod"]["id"]] = {"last": res["price"], "currency": res["cur"], "when": now, "via": res["via"], "offers": res["offers"]}
+        per[res["prod"]["id"]] = {"last": res["price"], "currency": res["cur"], "eur": res["eur"], "when": now, "via": res["via"], "offers": res["offers"]}
     limits = data.setdefault("limits", {})
-    if limits.get("EUR") == 15.0:
-        limits.pop("EUR")
-    for cur in sorted({r["cur"] for r in results}):
-        best = min((r for r in results if r["cur"] == cur), key=lambda r: r["price"])
-        price = best["price"]
-        if cur not in limits:
-            limits[cur] = START_LIMITS.get(cur, price)
-            print("Kinguin: starting point for", cur, "is", price, "on", best["prod"]["id"])
-        limit = float(limits[cur])
-        data.update({"last": price, "currency": cur, "when": now, "cheapest_on": best["prod"]["id"]})
-        tolerance = 0.004 if cur == "EUR" else limit * 0.01
-        print("Kinguin: cheapest overall", price, cur, "on", best["prod"]["id"], "| alert below", round(limit - tolerance, 2))
-        if price < limit - tolerance:
-            p = data.get("pending")
-            if p and p[0] == cur and abs(p[1] - price) < 0.005:
-                p[2] += 1
-            else:
-                p = data["pending"] = [cur, price, 1]
-            if p[2] >= CONFIRM_CHECKS:
-                limits[cur] = price
-                data.pop("pending", None)
-                notify("Kinguin: lower price", f"Cheapest is now {price:.2f} {cur} on {best['prod']['name']} (was {limit:.2f})", best["prod"]["url"])
+    best = min(results, key=lambda r: r["eur"])
+    price = best["eur"]
+    if "EUR" not in limits:
+        limits["EUR"] = price
+        print("Kinguin: starting point is", price, "EUR on", best["prod"]["id"])
+    limit = float(limits["EUR"])
+    data.update({"last": price, "currency": "EUR", "when": now, "cheapest_on": best["prod"]["id"]})
+    for k in ("offers", "via"):
+        data.pop(k, None)
+    print("Kinguin: cheapest overall", price, "EUR on", best["prod"]["id"], "| alert below", round(limit * (1 - TOLERANCE), 2))
+    if price < limit * (1 - TOLERANCE):
+        p = data.get("pending")
+        if p and abs(p[0] - price) < 0.03:
+            p[1] += 1
         else:
+            p = data["pending"] = [price, 1]
+        if p[1] >= CONFIRM_CHECKS:
+            limits["EUR"] = price
             data.pop("pending", None)
+            shown = f"{best['price']:.2f} {best['cur']}"
+            notify("Kinguin: lower price", f"Cheapest is now about {price:.2f} EUR ({shown}) on {best['prod']['name']} (was {limit:.2f})", best["prod"]["url"])
+    else:
+        data.pop("pending", None)
