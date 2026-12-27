@@ -94,20 +94,7 @@
   "kind": "restock",
   "when": "2026-12-27T09:58:46+00:00"
  },
- "gamingbro_pending": {
-  "backpack-hero-13325": [
-   "available",
-   1
-  ],
-  "jazzpunk-directors-cut-14092": [
-   "available",
-   1
-  ],
-  "nuclear-throne-11572": [
-   "available",
-   1
-  ]
- },
+ "gamingbro_pending": {},
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
@@ -123,6 +110,11 @@
     "offers": [
      {
       "cur": "EUR",
+      "price": 14.31,
+      "seller": "VSS GAME"
+     },
+     {
+      "cur": "EUR",
       "price": 14.03,
       "seller": "Nextuin"
      },
@@ -133,60 +125,50 @@
      },
      {
       "cur": "EUR",
-      "price": 14.31,
-      "seller": "VSS GAME"
-     },
-     {
-      "cur": "EUR",
       "price": 14.33,
       "seller": "KENTO"
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T18:40:52+00:00"
+    "when": "2026-12-27T18:50:57+00:00"
    },
    "cp2077_eu": {
-    "currency": "EUR",
+    "currency": "USD",
     "eur": 12.67,
-    "last": 12.67,
+    "last": 14.09,
     "offers": [
      {
-      "cur": "EUR",
-      "price": 12.95,
-      "seller": "VSS GAME"
-     },
-     {
-      "cur": "EUR",
-      "price": 12.67,
+      "cur": "USD",
+      "price": 14.09,
       "seller": "WorldKey"
      },
      {
-      "cur": "EUR",
-      "price": 12.68,
+      "cur": "USD",
+      "price": 14.1,
       "seller": "PossibleStore"
      },
      {
-      "cur": "EUR",
-      "price": 14.32,
+      "cur": "USD",
+      "price": 14.4,
+      "seller": "VSS GAME"
+     },
+     {
+      "cur": "USD",
+      "price": 15.93,
       "seller": "Nextuin"
      },
      {
-      "cur": "EUR",
-      "price": 14.33,
+      "cur": "USD",
+      "price": 15.94,
       "seller": "KENTO"
-     },
-     {
-      "cur": "EUR",
-      "price": 14.99,
-      "seller": "Wise Choice"
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T18:40:52+00:00"
+    "when": "2026-12-27T18:50:57+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-27T18:40:52+00:00"
+  "when": "2026-12-27T18:50:57+00:00"
  },
  "upskill_blocked": 206,
  "upskill_debug": {
