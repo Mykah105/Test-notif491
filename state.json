@@ -94,63 +94,59 @@
   "kind": "restock",
   "when": "2026-12-27T08:20:55+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "backpack-hero-13325": [
+   "available",
+   1
+  ],
+  "jazzpunk-directors-cut-14092": [
+   "available",
+   1
+  ],
+  "nuclear-throne-11572": [
+   "available",
+   1
+  ]
+ },
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
-  "currency": "USD",
-  "last": 14.39,
+  "currency": "EUR",
+  "last": 12.93,
   "limits": {
-   "EUR": 14.3,
-   "USD": 17.0
+   "EUR": 15.0
   },
-  "offers": [
-   {
-    "cur": "USD",
-    "price": 15.91,
-    "seller": "Nextuin"
-   },
-   {
-    "cur": "USD",
-    "price": 15.92,
-    "seller": "VSS GAME"
-   },
-   {
-    "cur": "USD",
-    "price": 15.94,
-    "seller": "KENTO"
-   }
-  ],
   "pending": [
-   "USD",
-   14.39,
+   12.93,
    1
   ],
   "products": {
    "cp2077": {
-    "currency": "EUR",
-    "last": 14.3,
+    "currency": "USD",
+    "eur": 14.3,
+    "last": 15.91,
     "offers": [
      {
-      "cur": "EUR",
-      "price": 14.31,
-      "seller": "VSS GAME"
-     },
-     {
-      "cur": "EUR",
-      "price": 14.3,
+      "cur": "USD",
+      "price": 15.91,
       "seller": "Nextuin"
      },
      {
-      "cur": "EUR",
-      "price": 14.33,
+      "cur": "USD",
+      "price": 15.92,
+      "seller": "VSS GAME"
+     },
+     {
+      "cur": "USD",
+      "price": 15.94,
       "seller": "KENTO"
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T08:51:01+00:00"
+    "when": "2026-12-27T09:01:24+00:00"
    },
    "cp2077_eu": {
     "currency": "USD",
+    "eur": 12.93,
     "last": 14.39,
     "offers": [
      {
@@ -180,11 +176,11 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T08:51:01+00:00"
+    "when": "2026-12-27T09:01:24+00:00"
    }
   },
-  "via": "reader",
-  "when": "2026-12-27T08:51:01+00:00"
+  "unified": true,
+  "when": "2026-12-27T09:01:24+00:00"
  },
  "upskill_blocked": 197,
  "upskill_debug": {
