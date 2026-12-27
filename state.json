@@ -66,13 +66,13 @@
  "fe83c207dd03": false,
  "gamingbro": {
   "a-fishermans-tale-2-14087": "available",
-  "back-4-blood-deluxe-edition-11141": "tomorrow",
+  "back-4-blood-deluxe-edition-11141": "out",
   "backpack-hero-13325": "tomorrow",
   "bright-memory-infinite-14081": "out",
   "commandos-2-hd-remaster-14090": "out",
   "creatures-of-ava-14094": "tomorrow",
   "deathbulge-battle-of-the-bands-14093": "out",
-  "disciples-liberation-14088": "out",
+  "disciples-liberation-14088": "tomorrow",
   "dungeons-3-11087": "tomorrow",
   "guardians-frontline-14075": "available",
   "hellsweeper-vr-14078": "out",
@@ -95,11 +95,7 @@
   "when": "2026-12-27T08:20:55+00:00"
  },
  "gamingbro_pending": {
-  "back-4-blood-deluxe-edition-11141": [
-   "out",
-   1
-  ],
-  "disciples-liberation-14088": [
+  "commandos-2-hd-remaster-14090": [
    "tomorrow",
    1
   ]
