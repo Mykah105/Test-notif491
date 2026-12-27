@@ -169,12 +169,52 @@
   "unified": true,
   "when": "2026-12-27T09:01:24+00:00"
  },
- "upskill_blocked": 197,
+ "kinguin_debug_cp2077": {
+  "attempts": [
+   {
+    "name": "reader",
+    "offers": [],
+    "size": 176,
+    "status": 401,
+    "text": "AuthenticationRequiredError: You have been blocked from performing anonymous queries: suspicious activities were observed previously from your IP address. Please authenticate."
+   },
+   {
+    "name": "direct",
+    "offers": [],
+    "size": 434,
+    "status": 403,
+    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;626c3817&#46;1798362674&#46;48170002 https&#58;&#47;&#47;errors&#46;edgesuite&#"
+   }
+  ],
+  "tried": "reader: HTTP 401; direct: HTTP 403",
+  "when": "2026-12-27T09:11:14+00:00"
+ },
+ "kinguin_debug_cp2077_eu": {
+  "attempts": [
+   {
+    "name": "reader",
+    "offers": [],
+    "size": 176,
+    "status": 401,
+    "text": "AuthenticationRequiredError: You have been blocked from performing anonymous queries: suspicious activities were observed previously from your IP address. Please authenticate."
+   },
+   {
+    "name": "direct",
+    "offers": [],
+    "size": 439,
+    "status": 403,
+    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64252&#47;cyberpunk&#45;2077&#45;eu&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;636c3817&#46;1798362677&#46;e164526 https&#58;&#47;&#47;errors&#46;edges"
+   }
+  ],
+  "tried": "reader: HTTP 401; direct: HTTP 403",
+  "when": "2026-12-27T09:11:14+00:00"
+ },
+ "upskill_blocked": 198,
  "upskill_debug": {
   "kind": "bot check",
-  "size": 12068,
+  "size": 12028,
   "snippet": "One moment, please... Loader Please wait while your request is being verified...",
   "status": 200,
-  "when": "2026-12-27T08:41:05+00:00"
+  "when": "2026-12-27T09:11:13+00:00"
  }
 }
