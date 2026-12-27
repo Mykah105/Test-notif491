@@ -105,26 +105,27 @@
   "offers": [
    {
     "cur": "USD",
-    "pass": false,
     "price": 15.91,
     "seller": "Nextuin"
    },
    {
     "cur": "USD",
-    "pass": false,
     "price": 15.92,
     "seller": "VSS GAME"
    },
    {
     "cur": "USD",
-    "pass": false,
     "price": 15.94,
     "seller": "KENTO"
    }
   ],
-  "offers_text": "",
+  "pending": [
+   "USD",
+   15.91,
+   1
+  ],
   "via": "reader",
-  "when": "2026-12-27T08:20:55+00:00"
+  "when": "2026-12-27T08:31:05+00:00"
  },
  "upskill_blocked": 196,
  "upskill_debug": {
