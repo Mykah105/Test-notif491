@@ -7,7 +7,6 @@ URL = "https://www.kinguin.net/category/64382/cyberpunk-2077-steam-altergift"
 READER = "https://r.jina.ai/" + URL
 READER_HEADERS = {"Accept": "text/plain", "X-Return-Format": "html", "X-No-Cache": "true"}
 START_LIMITS = {"EUR": 14.18}
-KNOWN_PASS = ["KENTO"]
 CONFIRM_CHECKS = 2
 SYMBOLS = {"€": "EUR", "$": "USD", "£": "GBP", "EUR": "EUR", "USD": "USD", "GBP": "GBP"}
 HEADERS = {
@@ -45,43 +44,27 @@ def find_offers(html):
     return offers
 
 
-def is_pass(name, plain):
-    if not name:
-        return False
-    pat = re.escape(name) + r"(?:(?!Buy now).){0,120}?With KING.s Pass"
-    return re.search(pat, plain, re.I) is not None
-
-
-def offers_excerpt(plain):
-    i = plain.find("Other Offers")
-    return plain[i:i + 300] if i >= 0 else ""
-
-
-def find_price(text, known_pass):
-    plain = _plain(text)
+def find_price(text):
     offers = find_offers(text)
-    for o in offers:
-        o["pass"] = o["seller"] in known_pass or is_pass(o["seller"], plain)
-    normal = [o for o in offers if not o["pass"]]
-    if normal:
-        best = min(normal, key=lambda o: o["price"])
-        return best["price"], best["cur"], offers, offers_excerpt(plain)
+    if offers:
+        best = min(offers, key=lambda o: o["price"])
+        return best["price"], best["cur"], offers
+    plain = _plain(text)
     meta = [
         r'product:price:amount["\']?[^>\n]*?content=["\']([0-9]+(?:[.,][0-9]+)?)',
         r'content=["\']([0-9]+(?:[.,][0-9]+)?)["\'][^>]*product:price:amount',
         r'product:price:amount:\s*([0-9]+(?:[.,][0-9]+)?)',
     ]
-    if not offers:
-        for p in meta:
-            m = re.search(p, text, re.I)
-            if m:
-                return float(m.group(1).replace(",", ".")), "EUR", [], ""
-        m = re.search(CUR + r"\s?" + NUM + r"\s*-\s?\d{1,2}\s?%", plain)
+    for p in meta:
+        m = re.search(p, text, re.I)
         if m:
-            return float(m.group(2).replace(",", ".")), SYMBOLS[m.group(1)], [], ""
-        m = re.search(NUM + r"\s?" + CUR + r"\s*-\s?\d{1,2}\s?%", plain)
-        if m:
-            return float(m.group(1).replace(",", ".")), SYMBOLS[m.group(2)], [], ""
+            return float(m.group(1).replace(",", ".")), "EUR", []
+    m = re.search(CUR + r"\s?" + NUM + r"\s*-\s?\d{1,2}\s?%", plain)
+    if m:
+        return float(m.group(2).replace(",", ".")), SYMBOLS[m.group(1)], []
+    m = re.search(NUM + r"\s?" + CUR + r"\s*-\s?\d{1,2}\s?%", plain)
+    if m:
+        return float(m.group(1).replace(",", ".")), SYMBOLS[m.group(2)], []
     return None
 
 
@@ -101,8 +84,6 @@ def check(state, notify):
     if now_dt.minute % 10 > 1:
         return
     now = now_dt.isoformat(timespec="seconds")
-    data = state.setdefault("kinguin_cp2077", {})
-    known_pass = set(KNOWN_PASS) | set(data.get("pass_sellers", []))
     attempts = []
     details = []
     found = None
@@ -116,7 +97,7 @@ def check(state, notify):
         attempts.append(f"{name}: HTTP {r.status_code}")
         details.append(_describe(name, r))
         if r.status_code == 200:
-            found = find_price(r.text, known_pass)
+            found = find_price(r.text)
             if found:
                 attempts[-1] += " ok"
                 break
@@ -126,14 +107,16 @@ def check(state, notify):
         print("Kinguin: no price |", note)
         state["kinguin_debug"] = {"when": now, "tried": note[:300], "attempts": details}
         return
-    price, cur, offers, excerpt = found
+    price, cur, offers = found
     state.pop("kinguin_debug", None)
+    data = state.setdefault("kinguin_cp2077", {})
+    data.pop("pass_sellers", None)
+    data.pop("offers_text", None)
     limits = data.setdefault("limits", {})
     if cur not in limits:
         limits[cur] = START_LIMITS.get(cur, price)
     limit = float(limits[cur])
-    pass_sellers = sorted(known_pass | {o["seller"] for o in offers if o.get("pass") and o["seller"]})
-    data.update({"last": price, "currency": cur, "when": now, "via": attempts[-1].split(":")[0], "offers": offers, "offers_text": excerpt, "pass_sellers": pass_sellers})
+    data.update({"last": price, "currency": cur, "when": now, "via": attempts[-1].split(":")[0], "offers": offers})
     tolerance = 0.004 if cur == "EUR" else limit * 0.01
     print("Kinguin: price", price, cur, "| alert below", round(limit - tolerance, 2))
     if price < limit - tolerance:
