@@ -104,24 +104,58 @@
   },
   "products": {
    "cp2077": {
-    "currency": "USD",
-    "eur": 13.99,
-    "last": 15.56,
+    "currency": "EUR",
+    "eur": 13.96,
+    "last": 13.96,
     "offers": [
      {
-      "cur": "USD",
-      "price": 15.56,
+      "cur": "EUR",
+      "price": 14.3,
       "seller": "Nextuin"
      },
      {
+      "cur": "EUR",
+      "price": 13.96,
+      "seller": "PossibleStore"
+     },
+     {
+      "cur": "EUR",
+      "price": 14.31,
+      "seller": "VSS GAME"
+     },
+     {
+      "cur": "EUR",
+      "price": 14.33,
+      "seller": "KENTO"
+     }
+    ],
+    "via": "reader",
+    "when": "2026-12-27T19:50:49+00:00"
+   },
+   "cp2077_eu": {
+    "currency": "USD",
+    "eur": 12.67,
+    "last": 14.09,
+    "offers": [
+     {
       "cur": "USD",
-      "price": 15.57,
+      "price": 14.09,
+      "seller": "WorldKey"
+     },
+     {
+      "cur": "USD",
+      "price": 14.1,
       "seller": "PossibleStore"
      },
      {
       "cur": "USD",
-      "price": 15.92,
+      "price": 14.4,
       "seller": "VSS GAME"
+     },
+     {
+      "cur": "USD",
+      "price": 15.93,
+      "seller": "Nextuin"
      },
      {
       "cur": "USD",
@@ -130,50 +164,11 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T19:40:51+00:00"
-   },
-   "cp2077_eu": {
-    "currency": "EUR",
-    "eur": 12.67,
-    "last": 12.67,
-    "offers": [
-     {
-      "cur": "EUR",
-      "price": 12.95,
-      "seller": "VSS GAME"
-     },
-     {
-      "cur": "EUR",
-      "price": 12.67,
-      "seller": "WorldKey"
-     },
-     {
-      "cur": "EUR",
-      "price": 12.68,
-      "seller": "PossibleStore"
-     },
-     {
-      "cur": "EUR",
-      "price": 14.32,
-      "seller": "Nextuin"
-     },
-     {
-      "cur": "EUR",
-      "price": 14.33,
-      "seller": "KENTO"
-     },
-     {
-      "cur": "EUR",
-      "price": 14.99,
-      "seller": "Wise Choice"
-     }
-    ],
-    "via": "reader",
-    "when": "2026-12-27T19:40:51+00:00"
+    "when": "2026-12-27T19:50:49+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-27T19:40:51+00:00"
+  "when": "2026-12-27T19:50:49+00:00"
  },
  "upskill_blocked": 207,
  "upskill_debug": {
