@@ -9,15 +9,15 @@ PRODUCTS = [
         "id": "cp2077",
         "name": "Cyberpunk 2077 (Steam Altergift)",
         "url": "https://www.kinguin.net/category/64382/cyberpunk-2077-steam-altergift",
-        "start": {"EUR": 14.18},
     },
     {
         "id": "cp2077_eu",
         "name": "Cyberpunk 2077 EU PC (Steam Altergift)",
         "url": "https://www.kinguin.net/category/64252/cyberpunk-2077-eu-steam-altergift",
-        "start": {},
     },
 ]
+STATE_KEY = "kinguin_cp2077"
+START_LIMITS = {"EUR": 14.18}
 READER_HEADERS = {"Accept": "text/plain", "X-Return-Format": "html", "X-No-Cache": "true"}
 CONFIRM_CHECKS = 2
 SYMBOLS = {"€": "EUR", "$": "USD", "£": "GBP", "EUR": "EUR", "USD": "USD", "GBP": "GBP"}
@@ -91,11 +91,12 @@ def _describe(name, r):
     }
 
 
-def check_product(state, notify, prod, now):
+def fetch_product(state, prod, now):
     reader = "https://r.jina.ai/" + prod["url"]
     attempts = []
     details = []
     found = None
+    via = ""
     for name, url, hdrs in (("reader", reader, READER_HEADERS), ("direct", prod["url"], HEADERS)):
         try:
             r = requests.get(url, headers=hdrs, timeout=45)
@@ -109,6 +110,7 @@ def check_product(state, notify, prod, now):
             found = find_price(r.text)
             if found:
                 attempts[-1] += " ok"
+                via = name
                 break
             attempts[-1] += " no price"
     debug_key = "kinguin_debug_" + prod["id"]
@@ -116,31 +118,11 @@ def check_product(state, notify, prod, now):
         note = "; ".join(attempts)
         print("Kinguin", prod["id"], ": no price |", note)
         state[debug_key] = {"when": now, "tried": note[:300], "attempts": details}
-        return
-    price, cur, offers = found
+        return None
     state.pop(debug_key, None)
-    data = state.setdefault("kinguin_" + prod["id"], {})
-    data.pop("pass_sellers", None)
-    data.pop("offers_text", None)
-    limits = data.setdefault("limits", {})
-    if cur not in limits:
-        limits[cur] = prod["start"].get(cur, price)
-    limit = float(limits[cur])
-    data.update({"last": price, "currency": cur, "when": now, "via": attempts[-1].split(":")[0], "offers": offers})
-    tolerance = 0.004 if cur == "EUR" else limit * 0.01
-    print("Kinguin", prod["id"], ": price", price, cur, "| alert below", round(limit - tolerance, 2))
-    if price < limit - tolerance:
-        p = data.get("pending")
-        if p and p[0] == cur and abs(p[1] - price) < 0.005:
-            p[2] += 1
-        else:
-            p = data["pending"] = [cur, price, 1]
-        if p[2] >= CONFIRM_CHECKS:
-            limits[cur] = price
-            data.pop("pending", None)
-            notify("Kinguin: lower price", f"{prod['name']} is now {price:.2f} {cur} (was {limit:.2f})", prod["url"])
-    else:
-        data.pop("pending", None)
+    price, cur, offers = found
+    print("Kinguin", prod["id"], ": cheapest", price, cur, "via", via)
+    return {"prod": prod, "price": price, "cur": cur, "offers": offers, "via": via}
 
 
 def check(state, notify):
@@ -149,10 +131,45 @@ def check(state, notify):
         return
     now = now_dt.isoformat(timespec="seconds")
     state.pop("kinguin_debug", None)
+    state.pop("kinguin_cp2077_eu", None)
+    results = []
     for i, prod in enumerate(PRODUCTS):
         if i:
             time.sleep(3)
         try:
-            check_product(state, notify, prod, now)
+            res = fetch_product(state, prod, now)
         except Exception as e:
             print("Kinguin", prod["id"], "crashed:", e)
+            continue
+        if res:
+            results.append(res)
+    if not results:
+        return
+    data = state.setdefault(STATE_KEY, {})
+    data.pop("pass_sellers", None)
+    data.pop("offers_text", None)
+    per = data.setdefault("products", {})
+    for res in results:
+        per[res["prod"]["id"]] = {"last": res["price"], "currency": res["cur"], "when": now, "via": res["via"], "offers": res["offers"]}
+    limits = data.setdefault("limits", {})
+    for cur in sorted({r["cur"] for r in results}):
+        best = min((r for r in results if r["cur"] == cur), key=lambda r: r["price"])
+        if cur not in limits:
+            limits[cur] = START_LIMITS.get(cur, best["price"])
+        limit = float(limits[cur])
+        price = best["price"]
+        data.update({"last": price, "currency": cur, "when": now, "cheapest_on": best["prod"]["id"]})
+        tolerance = 0.004 if cur == "EUR" else limit * 0.01
+        print("Kinguin: cheapest overall", price, cur, "on", best["prod"]["id"], "| alert below", round(limit - tolerance, 2))
+        if price < limit - tolerance:
+            p = data.get("pending")
+            if p and p[0] == cur and abs(p[1] - price) < 0.005:
+                p[2] += 1
+            else:
+                p = data["pending"] = [cur, price, 1]
+            if p[2] >= CONFIRM_CHECKS:
+                limits[cur] = price
+                data.pop("pending", None)
+                notify("Kinguin: lower price", f"Cheapest is now {price:.2f} {cur} on {best['prod']['name']} (was {limit:.2f})", best["prod"]["url"])
+        else:
+            data.pop("pending", None)
