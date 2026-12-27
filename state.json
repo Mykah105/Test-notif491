@@ -99,8 +99,8 @@
   "currency": "USD",
   "last": 15.91,
   "limits": {
-   "EUR": 14.18,
-   "USD": 15.77
+   "EUR": 15.0,
+   "USD": 17.0
   },
   "offers": [
    {
