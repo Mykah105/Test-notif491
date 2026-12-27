@@ -85,7 +85,7 @@
   "pocket-bravery-14079": "out",
   "praetorians-hd-remaster-14089": "out",
   "the-lego-movie-2-video-game-11676": "out",
-  "the-vale-shadow-of-the-crown-14085": "out",
+  "the-vale-shadow-of-the-crown-14085": "tomorrow",
   "zona-origin-14077": "out"
  },
  "gamingbro_last_alert": {
@@ -94,12 +94,7 @@
   "kind": "restock",
   "when": "2026-12-27T00:02:32+00:00"
  },
- "gamingbro_pending": {
-  "the-vale-shadow-of-the-crown-14085": [
-   "tomorrow",
-   1
-  ]
- },
+ "gamingbro_pending": {},
  "kinguin_cp2077": {
   "currency": "USD",
   "last": 15.93,
@@ -132,13 +127,13 @@
     "offers": [
      {
       "cur": "EUR",
-      "price": 14.31,
-      "seller": "VSS GAME"
+      "price": 14.3,
+      "seller": "Nextuin"
      },
      {
       "cur": "EUR",
-      "price": 14.3,
-      "seller": "Nextuin"
+      "price": 14.31,
+      "seller": "VSS GAME"
      },
      {
       "cur": "EUR",
@@ -146,7 +141,7 @@
       "seller": "KENTO"
      }
     ],
-    "size": 842186,
+    "size": 842159,
     "status": 200,
     "text": "Cyberpunk 2077 Steam Altergift | Buy cheap on Kinguin.net svg]:fill-background-surface-primary lg:hidden\" aria-disabled=\"false\" aria-busy=\"false\" aria-label=\"Menu\" aria-expanded=\"false\"> a]:px-3 [&>a]:font-[700] [&>a]:text-primary-kinguin-brand\"> svg]:text-base [&>svg]:text-icon-dark duration-200 se"
    },
@@ -155,11 +150,11 @@
     "offers": [],
     "size": 434,
     "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;9067cd17&#46;1798341060&#46;3510d07a https&#58;&#47;&#47;errors&#46;edgesuite&#"
+    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;e6d11102&#46;1798341657&#46;3efa5f94 https&#58;&#47;&#47;errors&#46;edgesuite&#"
    }
   ],
   "tried": "reader: HTTP 200 no price; direct: HTTP 403",
-  "when": "2026-12-27T03:10:57+00:00"
+  "when": "2026-12-27T03:20:56+00:00"
  },
  "upskill_blocked": 190,
  "upskill_debug": {
