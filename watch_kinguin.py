@@ -1,12 +1,24 @@
 import re
+import time
 from datetime import datetime, timezone
 
 import requests
 
-URL = "https://www.kinguin.net/category/64382/cyberpunk-2077-steam-altergift"
-READER = "https://r.jina.ai/" + URL
+PRODUCTS = [
+    {
+        "id": "cp2077",
+        "name": "Cyberpunk 2077 (Steam Altergift)",
+        "url": "https://www.kinguin.net/category/64382/cyberpunk-2077-steam-altergift",
+        "start": {"EUR": 14.18},
+    },
+    {
+        "id": "cp2077_eu",
+        "name": "Cyberpunk 2077 EU PC (Steam Altergift)",
+        "url": "https://www.kinguin.net/category/64252/cyberpunk-2077-eu-steam-altergift",
+        "start": {},
+    },
+]
 READER_HEADERS = {"Accept": "text/plain", "X-Return-Format": "html", "X-No-Cache": "true"}
-START_LIMITS = {"EUR": 14.18}
 CONFIRM_CHECKS = 2
 SYMBOLS = {"€": "EUR", "$": "USD", "£": "GBP", "EUR": "EUR", "USD": "USD", "GBP": "GBP"}
 HEADERS = {
@@ -79,15 +91,12 @@ def _describe(name, r):
     }
 
 
-def check(state, notify):
-    now_dt = datetime.now(timezone.utc)
-    if now_dt.minute % 10 > 1:
-        return
-    now = now_dt.isoformat(timespec="seconds")
+def check_product(state, notify, prod, now):
+    reader = "https://r.jina.ai/" + prod["url"]
     attempts = []
     details = []
     found = None
-    for name, url, hdrs in (("reader", READER, READER_HEADERS), ("direct", URL, HEADERS)):
+    for name, url, hdrs in (("reader", reader, READER_HEADERS), ("direct", prod["url"], HEADERS)):
         try:
             r = requests.get(url, headers=hdrs, timeout=45)
         except Exception as e:
@@ -102,23 +111,24 @@ def check(state, notify):
                 attempts[-1] += " ok"
                 break
             attempts[-1] += " no price"
+    debug_key = "kinguin_debug_" + prod["id"]
     if not found:
         note = "; ".join(attempts)
-        print("Kinguin: no price |", note)
-        state["kinguin_debug"] = {"when": now, "tried": note[:300], "attempts": details}
+        print("Kinguin", prod["id"], ": no price |", note)
+        state[debug_key] = {"when": now, "tried": note[:300], "attempts": details}
         return
     price, cur, offers = found
-    state.pop("kinguin_debug", None)
-    data = state.setdefault("kinguin_cp2077", {})
+    state.pop(debug_key, None)
+    data = state.setdefault("kinguin_" + prod["id"], {})
     data.pop("pass_sellers", None)
     data.pop("offers_text", None)
     limits = data.setdefault("limits", {})
     if cur not in limits:
-        limits[cur] = START_LIMITS.get(cur, price)
+        limits[cur] = prod["start"].get(cur, price)
     limit = float(limits[cur])
     data.update({"last": price, "currency": cur, "when": now, "via": attempts[-1].split(":")[0], "offers": offers})
     tolerance = 0.004 if cur == "EUR" else limit * 0.01
-    print("Kinguin: price", price, cur, "| alert below", round(limit - tolerance, 2))
+    print("Kinguin", prod["id"], ": price", price, cur, "| alert below", round(limit - tolerance, 2))
     if price < limit - tolerance:
         p = data.get("pending")
         if p and p[0] == cur and abs(p[1] - price) < 0.005:
@@ -128,6 +138,21 @@ def check(state, notify):
         if p[2] >= CONFIRM_CHECKS:
             limits[cur] = price
             data.pop("pending", None)
-            notify("Kinguin: lower price", f"Cyberpunk 2077 (Steam Altergift) is now {price:.2f} {cur} (was {limit:.2f})", URL)
+            notify("Kinguin: lower price", f"{prod['name']} is now {price:.2f} {cur} (was {limit:.2f})", prod["url"])
     else:
         data.pop("pending", None)
+
+
+def check(state, notify):
+    now_dt = datetime.now(timezone.utc)
+    if now_dt.minute % 10 > 1:
+        return
+    now = now_dt.isoformat(timespec="seconds")
+    state.pop("kinguin_debug", None)
+    for i, prod in enumerate(PRODUCTS):
+        if i:
+            time.sleep(3)
+        try:
+            check_product(state, notify, prod, now)
+        except Exception as e:
+            print("Kinguin", prod["id"], "crashed:", e)
