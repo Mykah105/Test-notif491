@@ -66,14 +66,14 @@
  "fe83c207dd03": false,
  "gamingbro": {
   "a-fishermans-tale-2-14087": "available",
-  "back-4-blood-deluxe-edition-11141": "out",
+  "back-4-blood-deluxe-edition-11141": "available",
   "backpack-hero-13325": "tomorrow",
   "bright-memory-infinite-14081": "out",
   "commandos-2-hd-remaster-14090": "out",
-  "creatures-of-ava-14094": "tomorrow",
+  "creatures-of-ava-14094": "available",
   "deathbulge-battle-of-the-bands-14093": "out",
   "disciples-liberation-14088": "out",
-  "dungeons-3-11087": "tomorrow",
+  "dungeons-3-11087": "available",
   "guardians-frontline-14075": "available",
   "hellsweeper-vr-14078": "out",
   "immortality-12938": "out",
@@ -89,25 +89,12 @@
   "zona-origin-14077": "out"
  },
  "gamingbro_last_alert": {
-  "card": "",
-  "game": "Creatures Of Ava",
+  "card": "18+ EU 2 left Back 4 Blood Deluxe Edition Legendary 4 tickets Activate by 30 Dec",
+  "game": "Back 4 Blood Deluxe Edition",
   "kind": "restock",
-  "when": "2026-12-27T00:02:32+00:00"
+  "when": "2026-12-27T08:20:55+00:00"
  },
- "gamingbro_pending": {
-  "back-4-blood-deluxe-edition-11141": [
-   "available",
-   1
-  ],
-  "creatures-of-ava-14094": [
-   "available",
-   1
-  ],
-  "dungeons-3-11087": [
-   "available",
-   1
-  ]
- },
+ "gamingbro_pending": {},
  "kinguin_cp2077": {
   "currency": "USD",
   "last": 15.91,
@@ -137,43 +124,7 @@
   ],
   "offers_text": "",
   "via": "reader",
-  "when": "2026-12-27T07:50:48+00:00"
- },
- "kinguin_debug": {
-  "attempts": [
-   {
-    "name": "reader",
-    "offers": [
-     {
-      "cur": "EUR",
-      "price": 14.3,
-      "seller": "Nextuin"
-     },
-     {
-      "cur": "EUR",
-      "price": 14.31,
-      "seller": "VSS GAME"
-     },
-     {
-      "cur": "EUR",
-      "price": 14.33,
-      "seller": "KENTO"
-     }
-    ],
-    "size": 842149,
-    "status": 200,
-    "text": "Cyberpunk 2077 Steam Altergift | Buy cheap on Kinguin.net svg]:fill-background-surface-primary lg:hidden\" aria-disabled=\"false\" aria-busy=\"false\" aria-label=\"Menu\" aria-expanded=\"false\"> a]:px-3 [&>a]:font-[700] [&>a]:text-primary-kinguin-brand\"> svg]:text-base [&>svg]:text-icon-dark duration-200 se"
-   },
-   {
-    "name": "direct",
-    "offers": [],
-    "size": 434,
-    "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;cc51c317&#46;1798359056&#46;6d8af3ce https&#58;&#47;&#47;errors&#46;edgesuite&#"
-   }
-  ],
-  "tried": "reader: HTTP 200 no price; direct: HTTP 403",
-  "when": "2026-12-27T08:10:54+00:00"
+  "when": "2026-12-27T08:20:55+00:00"
  },
  "upskill_blocked": 196,
  "upskill_debug": {
