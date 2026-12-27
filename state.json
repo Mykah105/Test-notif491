@@ -94,7 +94,12 @@
   "kind": "restock",
   "when": "2026-12-27T09:58:46+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "nuclear-throne-11572": [
+   "out",
+   1
+  ]
+ },
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
@@ -125,7 +130,7 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T15:50:54+00:00"
+    "when": "2026-12-27T16:01:25+00:00"
    },
    "cp2077_eu": {
     "currency": "EUR",
@@ -159,11 +164,11 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T15:50:54+00:00"
+    "when": "2026-12-27T16:01:25+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-27T15:50:54+00:00"
+  "when": "2026-12-27T16:01:25+00:00"
  },
  "upskill_blocked": 205,
  "upskill_debug": {
