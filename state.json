@@ -94,7 +94,20 @@
   "kind": "restock",
   "when": "2026-12-27T09:58:46+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "backpack-hero-13325": [
+   "available",
+   1
+  ],
+  "jazzpunk-directors-cut-14092": [
+   "available",
+   1
+  ],
+  "nuclear-throne-11572": [
+   "available",
+   1
+  ]
+ },
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
