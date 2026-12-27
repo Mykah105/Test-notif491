@@ -98,30 +98,30 @@
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
-  "last": 12.71,
+  "last": 12.67,
   "limits": {
    "EUR": 12.71
   },
   "products": {
    "cp2077": {
     "currency": "EUR",
-    "eur": 14.07,
-    "last": 14.07,
+    "eur": 14.03,
+    "last": 14.03,
     "offers": [
      {
       "cur": "EUR",
-      "price": 14.31,
-      "seller": "VSS GAME"
-     },
-     {
-      "cur": "EUR",
-      "price": 14.07,
+      "price": 14.03,
       "seller": "Nextuin"
      },
      {
       "cur": "EUR",
-      "price": 14.08,
+      "price": 14.04,
       "seller": "PossibleStore"
+     },
+     {
+      "cur": "EUR",
+      "price": 14.31,
+      "seller": "VSS GAME"
      },
      {
       "cur": "EUR",
@@ -130,52 +130,57 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T18:21:03+00:00"
+    "when": "2026-12-27T18:31:13+00:00"
    },
    "cp2077_eu": {
-    "currency": "USD",
-    "eur": 12.71,
-    "last": 14.14,
+    "currency": "EUR",
+    "eur": 12.67,
+    "last": 12.67,
     "offers": [
      {
-      "cur": "USD",
-      "price": 14.14,
-      "seller": "WorldKey"
-     },
-     {
-      "cur": "USD",
-      "price": 14.15,
-      "seller": "PossibleStore"
-     },
-     {
-      "cur": "USD",
-      "price": 14.4,
+      "cur": "EUR",
+      "price": 12.95,
       "seller": "VSS GAME"
      },
      {
-      "cur": "USD",
-      "price": 15.93,
+      "cur": "EUR",
+      "price": 12.67,
+      "seller": "WorldKey"
+     },
+     {
+      "cur": "EUR",
+      "price": 12.68,
+      "seller": "PossibleStore"
+     },
+     {
+      "cur": "EUR",
+      "price": 14.32,
       "seller": "Nextuin"
      },
      {
-      "cur": "USD",
-      "price": 15.94,
+      "cur": "EUR",
+      "price": 14.33,
       "seller": "KENTO"
+     },
+     {
+      "cur": "EUR",
+      "price": 14.99,
+      "seller": "Wise Choice"
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T18:21:03+00:00"
+    "when": "2026-12-27T18:31:13+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-27T18:21:03+00:00"
+  "when": "2026-12-27T18:31:13+00:00"
  },
- "upskill_blocked": 205,
+ "upskill_blocked": 206,
  "upskill_debug": {
   "kind": "bot check",
-  "size": 12037,
+  "size": 12026,
   "snippet": "One moment, please... Loader Please wait while your request is being verified...",
   "status": 200,
-  "when": "2026-12-27T14:21:13+00:00"
+  "when": "2026-12-27T18:31:12+00:00"
  }
 }
