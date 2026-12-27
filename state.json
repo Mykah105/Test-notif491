@@ -66,14 +66,14 @@
  "fe83c207dd03": false,
  "gamingbro": {
   "a-fishermans-tale-2-14087": "available",
-  "back-4-blood-deluxe-edition-11141": "available",
+  "back-4-blood-deluxe-edition-11141": "tomorrow",
   "backpack-hero-13325": "tomorrow",
   "bright-memory-infinite-14081": "out",
   "commandos-2-hd-remaster-14090": "out",
-  "creatures-of-ava-14094": "available",
+  "creatures-of-ava-14094": "tomorrow",
   "deathbulge-battle-of-the-bands-14093": "out",
   "disciples-liberation-14088": "out",
-  "dungeons-3-11087": "available",
+  "dungeons-3-11087": "tomorrow",
   "guardians-frontline-14075": "available",
   "hellsweeper-vr-14078": "out",
   "immortality-12938": "out",
@@ -95,16 +95,20 @@
   "when": "2026-12-27T08:20:55+00:00"
  },
  "gamingbro_pending": {
-  "back-4-blood-deluxe-edition-11141": [
-   "tomorrow",
+  "backpack-hero-13325": [
+   "available",
    1
   ],
-  "creatures-of-ava-14094": [
-   "tomorrow",
+  "jazzpunk-directors-cut-14092": [
+   "available",
    1
   ],
-  "dungeons-3-11087": [
-   "tomorrow",
+  "nuclear-throne-11572": [
+   "available",
+   1
+  ],
+  "the-vale-shadow-of-the-crown-14085": [
+   "available",
    1
   ]
  },
