@@ -17,7 +17,7 @@ PRODUCTS = [
     },
 ]
 STATE_KEY = "kinguin_cp2077"
-START_LIMITS = {"EUR": 14.18}
+START_LIMITS = {}
 READER_HEADERS = {"Accept": "text/plain", "X-Return-Format": "html", "X-No-Cache": "true"}
 CONFIRM_CHECKS = 2
 SYMBOLS = {"€": "EUR", "$": "USD", "£": "GBP", "EUR": "EUR", "USD": "USD", "GBP": "GBP"}
@@ -152,12 +152,15 @@ def check(state, notify):
     for res in results:
         per[res["prod"]["id"]] = {"last": res["price"], "currency": res["cur"], "when": now, "via": res["via"], "offers": res["offers"]}
     limits = data.setdefault("limits", {})
+    if limits.get("EUR") == 15.0:
+        limits.pop("EUR")
     for cur in sorted({r["cur"] for r in results}):
         best = min((r for r in results if r["cur"] == cur), key=lambda r: r["price"])
-        if cur not in limits:
-            limits[cur] = START_LIMITS.get(cur, best["price"])
-        limit = float(limits[cur])
         price = best["price"]
+        if cur not in limits:
+            limits[cur] = START_LIMITS.get(cur, price)
+            print("Kinguin: starting point for", cur, "is", price, "on", best["prod"]["id"])
+        limit = float(limits[cur])
         data.update({"last": price, "currency": cur, "when": now, "cheapest_on": best["prod"]["id"]})
         tolerance = 0.004 if cur == "EUR" else limit * 0.01
         print("Kinguin: cheapest overall", price, cur, "on", best["prod"]["id"], "| alert below", round(limit - tolerance, 2))
