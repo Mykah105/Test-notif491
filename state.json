@@ -130,45 +130,50 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T19:10:53+00:00"
+    "when": "2026-12-27T19:20:51+00:00"
    },
    "cp2077_eu": {
-    "currency": "USD",
+    "currency": "EUR",
     "eur": 12.67,
-    "last": 14.09,
+    "last": 12.67,
     "offers": [
      {
-      "cur": "USD",
-      "price": 14.09,
-      "seller": "WorldKey"
-     },
-     {
-      "cur": "USD",
-      "price": 14.1,
-      "seller": "PossibleStore"
-     },
-     {
-      "cur": "USD",
-      "price": 14.4,
+      "cur": "EUR",
+      "price": 12.95,
       "seller": "VSS GAME"
      },
      {
-      "cur": "USD",
-      "price": 15.93,
+      "cur": "EUR",
+      "price": 12.67,
+      "seller": "WorldKey"
+     },
+     {
+      "cur": "EUR",
+      "price": 12.68,
+      "seller": "PossibleStore"
+     },
+     {
+      "cur": "EUR",
+      "price": 14.32,
       "seller": "Nextuin"
      },
      {
-      "cur": "USD",
-      "price": 15.94,
+      "cur": "EUR",
+      "price": 14.33,
       "seller": "KENTO"
+     },
+     {
+      "cur": "EUR",
+      "price": 14.99,
+      "seller": "Wise Choice"
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T19:10:53+00:00"
+    "when": "2026-12-27T19:20:51+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-27T19:10:53+00:00"
+  "when": "2026-12-27T19:20:51+00:00"
  },
  "upskill_blocked": 206,
  "upskill_debug": {
