@@ -94,7 +94,16 @@
   "kind": "restock",
   "when": "2026-12-27T08:20:55+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "back-4-blood-deluxe-edition-11141": [
+   "out",
+   1
+  ],
+  "disciples-liberation-14088": [
+   "tomorrow",
+   1
+  ]
+ },
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
