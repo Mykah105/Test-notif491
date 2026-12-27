@@ -94,16 +94,11 @@
   "kind": "restock",
   "when": "2026-12-27T09:58:46+00:00"
  },
- "gamingbro_pending": {
-  "dungeons-3-11087": [
-   "available",
-   1
-  ]
- },
+ "gamingbro_pending": {},
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
-  "last": 12.94,
+  "last": 12.93,
   "limits": {
    "EUR": 12.93
   },
@@ -130,45 +125,45 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T15:20:53+00:00"
+    "when": "2026-12-27T15:31:04+00:00"
    },
    "cp2077_eu": {
-    "currency": "EUR",
-    "eur": 12.94,
-    "last": 12.94,
+    "currency": "USD",
+    "eur": 12.93,
+    "last": 14.39,
     "offers": [
      {
-      "cur": "EUR",
-      "price": 12.95,
-      "seller": "VSS GAME"
-     },
-     {
-      "cur": "EUR",
-      "price": 12.94,
+      "cur": "USD",
+      "price": 14.39,
       "seller": "WorldKey"
      },
      {
-      "cur": "EUR",
-      "price": 14.32,
+      "cur": "USD",
+      "price": 14.4,
+      "seller": "VSS GAME"
+     },
+     {
+      "cur": "USD",
+      "price": 15.93,
       "seller": "Nextuin"
      },
      {
-      "cur": "EUR",
-      "price": 14.33,
+      "cur": "USD",
+      "price": 15.94,
       "seller": "KENTO"
      },
      {
-      "cur": "EUR",
-      "price": 14.99,
+      "cur": "USD",
+      "price": 16.67,
       "seller": "Wise Choice"
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T15:20:53+00:00"
+    "when": "2026-12-27T15:31:04+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-27T15:20:53+00:00"
+  "when": "2026-12-27T15:31:04+00:00"
  },
  "upskill_blocked": 205,
  "upskill_debug": {
