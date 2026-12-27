@@ -94,7 +94,12 @@
   "kind": "restock",
   "when": "2026-12-27T09:58:46+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "mika-and-the-witchs-mountain-14091": [
+   "out",
+   1
+  ]
+ },
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
