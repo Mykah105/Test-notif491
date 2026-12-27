@@ -94,7 +94,16 @@
   "kind": "restock",
   "when": "2026-12-27T09:58:46+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "creatures-of-ava-14094": [
+   "tomorrow",
+   1
+  ],
+  "deathbulge-battle-of-the-bands-14093": [
+   "tomorrow",
+   1
+  ]
+ },
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
@@ -110,11 +119,6 @@
     "offers": [
      {
       "cur": "EUR",
-      "price": 14.31,
-      "seller": "VSS GAME"
-     },
-     {
-      "cur": "EUR",
       "price": 14.03,
       "seller": "Nextuin"
      },
@@ -125,12 +129,17 @@
      },
      {
       "cur": "EUR",
+      "price": 14.31,
+      "seller": "VSS GAME"
+     },
+     {
+      "cur": "EUR",
       "price": 14.33,
       "seller": "KENTO"
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T18:50:57+00:00"
+    "when": "2026-12-27T19:01:22+00:00"
    },
    "cp2077_eu": {
     "currency": "USD",
@@ -164,11 +173,11 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T18:50:57+00:00"
+    "when": "2026-12-27T19:01:22+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-27T18:50:57+00:00"
+  "when": "2026-12-27T19:01:22+00:00"
  },
  "upskill_blocked": 206,
  "upskill_debug": {
