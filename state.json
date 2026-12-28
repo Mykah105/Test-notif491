@@ -94,7 +94,12 @@
   "kind": "restock",
   "when": "2026-12-28T14:02:44+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "deathbulge-battle-of-the-bands-14093": [
+   "available",
+   1
+  ]
+ },
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
