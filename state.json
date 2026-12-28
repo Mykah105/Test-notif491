@@ -71,7 +71,7 @@
   "bright-memory-infinite-14081": "out",
   "commandos-2-hd-remaster-14090": "out",
   "creatures-of-ava-14094": "out",
-  "deathbulge-battle-of-the-bands-14093": "out",
+  "deathbulge-battle-of-the-bands-14093": "available",
   "disciples-liberation-14088": "out",
   "dungeons-3-11087": "out",
   "guardians-frontline-14075": "available",
@@ -89,17 +89,12 @@
   "zona-origin-14077": "out"
  },
  "gamingbro_last_alert": {
-  "card": "New 1 left Praetorians - HD Remaster Rare 2 tickets Activate by 15 Jan",
-  "game": "Praetorians Hd Remaster",
+  "card": "New 1 left Deathbulge: Battle of the Bands Rare 2 tickets Activate by 27 Jan",
+  "game": "Deathbulge Battle Of The Bands",
   "kind": "restock",
-  "when": "2026-12-28T14:02:44+00:00"
+  "when": "2026-12-28T14:10:56+00:00"
  },
- "gamingbro_pending": {
-  "deathbulge-battle-of-the-bands-14093": [
-   "available",
-   1
-  ]
- },
+ "gamingbro_pending": {},
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
@@ -115,8 +110,8 @@
     "offers": [
      {
       "cur": "EUR",
-      "price": 14.32,
-      "seller": "Nextuin"
+      "price": 13.96,
+      "seller": "PossibleStore"
      },
      {
       "cur": "EUR",
@@ -125,8 +120,8 @@
      },
      {
       "cur": "EUR",
-      "price": 13.96,
-      "seller": "PossibleStore"
+      "price": 14.32,
+      "seller": "Nextuin"
      },
      {
       "cur": "EUR",
@@ -135,7 +130,7 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-28T14:01:20+00:00"
+    "when": "2026-12-28T14:10:56+00:00"
    },
    "cp2077_eu": {
     "currency": "USD",
@@ -169,11 +164,11 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-28T14:01:20+00:00"
+    "when": "2026-12-28T14:10:56+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-28T14:01:20+00:00"
+  "when": "2026-12-28T14:10:56+00:00"
  },
  "upskill_blocked": 228,
  "upskill_debug": {
