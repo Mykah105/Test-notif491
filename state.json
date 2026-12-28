@@ -70,7 +70,7 @@
   "backpack-hero-13325": "available",
   "bright-memory-infinite-14081": "out",
   "commandos-2-hd-remaster-14090": "out",
-  "creatures-of-ava-14094": "available",
+  "creatures-of-ava-14094": "out",
   "deathbulge-battle-of-the-bands-14093": "available",
   "disciples-liberation-14088": "out",
   "dungeons-3-11087": "out",
@@ -94,12 +94,7 @@
   "kind": "restock",
   "when": "2026-12-28T00:02:45+00:00"
  },
- "gamingbro_pending": {
-  "creatures-of-ava-14094": [
-   "out",
-   1
-  ]
- },
+ "gamingbro_pending": {},
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
