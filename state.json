@@ -111,8 +111,8 @@
     "offers": [
      {
       "cur": "EUR",
-      "price": 13.96,
-      "seller": "PossibleStore"
+      "price": 14.32,
+      "seller": "Nextuin"
      },
      {
       "cur": "EUR",
@@ -121,8 +121,8 @@
      },
      {
       "cur": "EUR",
-      "price": 14.32,
-      "seller": "Nextuin"
+      "price": 13.96,
+      "seller": "PossibleStore"
      },
      {
       "cur": "EUR",
@@ -131,7 +131,7 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-28T21:40:51+00:00"
+    "when": "2026-12-28T21:51:08+00:00"
    },
    "cp2077_eu": {
     "currency": "USD",
@@ -165,11 +165,11 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-28T21:40:51+00:00"
+    "when": "2026-12-28T21:51:08+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-28T21:40:51+00:00"
+  "when": "2026-12-28T21:51:08+00:00"
  },
  "upskill_blocked": 236,
  "upskill_debug": {
