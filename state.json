@@ -77,7 +77,7 @@
   "guardians-frontline-14075": "available",
   "hellsweeper-vr-14078": "out",
   "immortality-12938": "out",
-  "jazzpunk-directors-cut-14092": "available",
+  "jazzpunk-directors-cut-14092": "out",
   "lego-star-wars-the-force-awakens-deluxe-edition-12891": "out",
   "lego-the-incredibles-11673": "out",
   "mika-and-the-witchs-mountain-14091": "out",
@@ -94,12 +94,7 @@
   "kind": "restock",
   "when": "2026-12-28T00:02:45+00:00"
  },
- "gamingbro_pending": {
-  "jazzpunk-directors-cut-14092": [
-   "out",
-   1
-  ]
- },
+ "gamingbro_pending": {},
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
