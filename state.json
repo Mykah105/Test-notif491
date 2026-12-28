@@ -104,76 +104,71 @@
   },
   "products": {
    "cp2077": {
-    "currency": "EUR",
+    "currency": "USD",
     "eur": 13.96,
-    "last": 13.96,
+    "last": 15.53,
     "offers": [
      {
-      "cur": "EUR",
-      "price": 14.32,
-      "seller": "Nextuin"
-     },
-     {
-      "cur": "EUR",
-      "price": 13.96,
+      "cur": "USD",
+      "price": 15.53,
       "seller": "PossibleStore"
      },
      {
-      "cur": "EUR",
-      "price": 14.31,
+      "cur": "USD",
+      "price": 15.92,
       "seller": "VSS GAME"
      },
      {
-      "cur": "EUR",
-      "price": 14.33,
+      "cur": "USD",
+      "price": 15.93,
+      "seller": "Nextuin"
+     },
+     {
+      "cur": "USD",
+      "price": 15.94,
       "seller": "KENTO"
      }
     ],
     "via": "reader",
-    "when": "2026-12-28T00:40:50+00:00"
+    "when": "2026-12-28T00:50:52+00:00"
    },
    "cp2077_eu": {
-    "currency": "EUR",
+    "currency": "USD",
     "eur": 12.63,
-    "last": 12.63,
+    "last": 14.05,
     "offers": [
      {
-      "cur": "EUR",
-      "price": 12.95,
-      "seller": "VSS GAME"
-     },
-     {
-      "cur": "EUR",
-      "price": 12.63,
+      "cur": "USD",
+      "price": 14.05,
       "seller": "WorldKey"
      },
      {
-      "cur": "EUR",
-      "price": 12.64,
+      "cur": "USD",
+      "price": 14.06,
       "seller": "PossibleStore"
      },
      {
-      "cur": "EUR",
-      "price": 14.32,
+      "cur": "USD",
+      "price": 14.4,
+      "seller": "VSS GAME"
+     },
+     {
+      "cur": "USD",
+      "price": 15.93,
       "seller": "Nextuin"
      },
      {
-      "cur": "EUR",
-      "price": 14.33,
+      "cur": "USD",
+      "price": 15.94,
       "seller": "KENTO"
-     },
-     {
-      "cur": "EUR",
-      "price": 14.99,
-      "seller": "Wise Choice"
      }
     ],
     "via": "reader",
-    "when": "2026-12-28T00:40:50+00:00"
+    "when": "2026-12-28T00:50:52+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-28T00:40:50+00:00"
+  "when": "2026-12-28T00:50:52+00:00"
  },
  "upskill_blocked": 213,
  "upskill_debug": {
