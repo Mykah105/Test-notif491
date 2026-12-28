@@ -94,7 +94,32 @@
   "kind": "restock",
   "when": "2026-12-27T09:58:46+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "backpack-hero-13325": [
+   "available",
+   1
+  ],
+  "creatures-of-ava-14094": [
+   "available",
+   1
+  ],
+  "deathbulge-battle-of-the-bands-14093": [
+   "available",
+   1
+  ],
+  "jazzpunk-directors-cut-14092": [
+   "available",
+   1
+  ],
+  "nuclear-throne-11572": [
+   "out",
+   1
+  ],
+  "the-vale-shadow-of-the-crown-14085": [
+   "out",
+   1
+  ]
+ },
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
@@ -110,13 +135,13 @@
     "offers": [
      {
       "cur": "EUR",
-      "price": 14.3,
-      "seller": "Nextuin"
+      "price": 13.96,
+      "seller": "PossibleStore"
      },
      {
       "cur": "EUR",
-      "price": 13.96,
-      "seller": "PossibleStore"
+      "price": 14.3,
+      "seller": "Nextuin"
      },
      {
       "cur": "EUR",
@@ -130,50 +155,45 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T23:50:56+00:00"
+    "when": "2026-12-28T00:01:19+00:00"
    },
    "cp2077_eu": {
-    "currency": "EUR",
+    "currency": "USD",
     "eur": 12.63,
-    "last": 12.63,
+    "last": 14.05,
     "offers": [
      {
-      "cur": "EUR",
-      "price": 12.95,
-      "seller": "VSS GAME"
-     },
-     {
-      "cur": "EUR",
-      "price": 12.63,
+      "cur": "USD",
+      "price": 14.05,
       "seller": "WorldKey"
      },
      {
-      "cur": "EUR",
-      "price": 12.64,
+      "cur": "USD",
+      "price": 14.06,
       "seller": "PossibleStore"
      },
      {
-      "cur": "EUR",
-      "price": 14.32,
+      "cur": "USD",
+      "price": 14.4,
+      "seller": "VSS GAME"
+     },
+     {
+      "cur": "USD",
+      "price": 15.93,
       "seller": "Nextuin"
      },
      {
-      "cur": "EUR",
-      "price": 14.33,
+      "cur": "USD",
+      "price": 15.94,
       "seller": "KENTO"
-     },
-     {
-      "cur": "EUR",
-      "price": 14.99,
-      "seller": "Wise Choice"
      }
     ],
     "via": "reader",
-    "when": "2026-12-27T23:50:56+00:00"
+    "when": "2026-12-28T00:01:19+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-27T23:50:56+00:00"
+  "when": "2026-12-28T00:01:19+00:00"
  },
  "upskill_blocked": 211,
  "upskill_debug": {
