@@ -190,11 +190,11 @@
     "offers": [],
     "size": 434,
     "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;4d0c0317&#46;1798481472&#46;74343c42 https&#58;&#47;&#47;errors&#46;edgesuite&#"
+    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;cca5dc17&#46;1798482078&#46;8e6387f4 https&#58;&#47;&#47;errors&#46;edgesuite&#"
    }
   ],
   "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-28T18:11:12+00:00"
+  "when": "2026-12-28T18:21:18+00:00"
  },
  "kinguin_debug_cp2077_eu": {
   "attempts": [
@@ -210,18 +210,18 @@
     "offers": [],
     "size": 441,
     "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64252&#47;cyberpunk&#45;2077&#45;eu&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;4d0c0317&#46;1798481475&#46;7434bc97 https&#58;&#47;&#47;errors&#46;edge"
+    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64252&#47;cyberpunk&#45;2077&#45;eu&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;d3a5dc17&#46;1798482082&#46;ab0e5c8b https&#58;&#47;&#47;errors&#46;edge"
    }
   ],
   "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-28T18:11:12+00:00"
+  "when": "2026-12-28T18:21:18+00:00"
  },
- "upskill_blocked": 233,
+ "upskill_blocked": 234,
  "upskill_debug": {
   "kind": "bot check",
-  "size": 11912,
+  "size": 11978,
   "snippet": "One moment, please... Loader Please wait while your request is being verified...",
   "status": 200,
-  "when": "2026-12-28T18:11:11+00:00"
+  "when": "2026-12-28T18:21:17+00:00"
  }
 }
