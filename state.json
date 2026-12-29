@@ -99,33 +99,29 @@
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
-  "last": 10.45,
+  "last": 10.43,
   "limits": {
-   "EUR": 10.54
+   "EUR": 10.43
   },
-  "pending": [
-   10.45,
-   1
-  ],
   "products": {
    "cp2077": {
     "currency": "EUR",
-    "eur": 11.53,
-    "last": 11.53,
+    "eur": 11.46,
+    "last": 11.46,
     "offers": [
      {
       "cur": "EUR",
-      "price": 11.54,
+      "price": 11.47,
       "seller": "Speedcool steam"
      },
      {
       "cur": "EUR",
-      "price": 11.53,
+      "price": 11.46,
       "seller": "KENTO"
      },
      {
       "cur": "EUR",
-      "price": 11.55,
+      "price": 11.49,
       "seller": "Taylorstore"
      },
      {
@@ -145,85 +141,50 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T22:10:53+00:00"
+    "when": "2026-12-29T22:31:12+00:00"
    },
    "cp2077_eu": {
-    "currency": "USD",
-    "eur": 10.45,
-    "last": 11.63,
+    "currency": "EUR",
+    "eur": 10.43,
+    "last": 10.43,
     "offers": [
      {
-      "cur": "USD",
-      "price": 11.63,
+      "cur": "EUR",
+      "price": 10.43,
       "seller": "KENTO"
      },
      {
-      "cur": "USD",
-      "price": 11.64,
+      "cur": "EUR",
+      "price": 10.44,
       "seller": "WorldKey"
      },
      {
-      "cur": "USD",
-      "price": 13.57,
+      "cur": "EUR",
+      "price": 12.22,
       "seller": "Nextuin"
      },
      {
-      "cur": "USD",
-      "price": 13.58,
+      "cur": "EUR",
+      "price": 12.23,
       "seller": "VSS GAME"
      },
      {
-      "cur": "USD",
-      "price": 13.99,
+      "cur": "EUR",
+      "price": 12.6,
       "seller": "PossibleStore"
+     },
+     {
+      "cur": "EUR",
+      "price": 14.99,
+      "seller": "Wise Choice"
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T22:10:53+00:00"
+    "when": "2026-12-29T22:31:12+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-29T22:10:53+00:00"
- },
- "kinguin_debug_cp2077": {
-  "attempts": [
-   {
-    "name": "reader",
-    "offers": [],
-    "size": 176,
-    "status": 401,
-    "text": "AuthenticationRequiredError: You have been blocked from performing anonymous queries: suspicious activities were observed previously from your IP address. Please authenticate."
-   },
-   {
-    "name": "direct",
-    "offers": [],
-    "size": 434,
-    "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;c4a5dc17&#46;1798582873&#46;76872526 https&#58;&#47;&#47;errors&#46;edgesuite&#"
-   }
-  ],
-  "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-29T22:21:13+00:00"
- },
- "kinguin_debug_cp2077_eu": {
-  "attempts": [
-   {
-    "name": "reader",
-    "offers": [],
-    "size": 176,
-    "status": 401,
-    "text": "AuthenticationRequiredError: You have been blocked from performing anonymous queries: suspicious activities were observed previously from your IP address. Please authenticate."
-   },
-   {
-    "name": "direct",
-    "offers": [],
-    "size": 441,
-    "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64252&#47;cyberpunk&#45;2077&#45;eu&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;d3a5dc17&#46;1798582876&#46;c7217828 https&#58;&#47;&#47;errors&#46;edge"
-   }
-  ],
-  "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-29T22:21:13+00:00"
+  "when": "2026-12-29T22:31:12+00:00"
  },
  "upskill_blocked": 259,
  "upskill_debug": {
