@@ -99,86 +99,91 @@
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
-  "last": 11.64,
+  "last": 11.6,
   "limits": {
    "EUR": 11.73
   },
   "pending": [
-   11.64,
+   11.6,
    1
   ],
   "products": {
    "cp2077": {
-    "currency": "USD",
-    "eur": 13.16,
-    "last": 14.64,
+    "currency": "EUR",
+    "eur": 13.11,
+    "last": 13.11,
     "offers": [
      {
-      "cur": "USD",
-      "price": 14.64,
+      "cur": "EUR",
+      "price": 13.96,
+      "seller": "PossibleStore"
+     },
+     {
+      "cur": "EUR",
+      "price": 13.11,
       "seller": "KENTO"
      },
      {
-      "cur": "USD",
-      "price": 14.65,
+      "cur": "EUR",
+      "price": 13.12,
       "seller": "Speedcool steam"
      },
      {
-      "cur": "USD",
-      "price": 15.27,
+      "cur": "EUR",
+      "price": 13.75,
       "seller": "VSS GAME"
      },
      {
-      "cur": "USD",
-      "price": 15.5,
-      "seller": "PossibleStore"
-     },
-     {
-      "cur": "USD",
-      "price": 16.02,
+      "cur": "EUR",
+      "price": 14.43,
       "seller": "Nextuin"
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T15:10:58+00:00"
+    "when": "2026-12-29T15:20:57+00:00"
    },
    "cp2077_eu": {
-    "currency": "USD",
-    "eur": 11.64,
-    "last": 12.95,
+    "currency": "EUR",
+    "eur": 11.6,
+    "last": 11.6,
     "offers": [
      {
-      "cur": "USD",
-      "price": 12.95,
+      "cur": "EUR",
+      "price": 12.6,
+      "seller": "PossibleStore"
+     },
+     {
+      "cur": "EUR",
+      "price": 11.6,
       "seller": "KENTO"
      },
      {
-      "cur": "USD",
-      "price": 12.96,
+      "cur": "EUR",
+      "price": 11.61,
       "seller": "WorldKey"
      },
      {
-      "cur": "USD",
-      "price": 13.58,
+      "cur": "EUR",
+      "price": 12.23,
       "seller": "VSS GAME"
      },
      {
-      "cur": "USD",
-      "price": 13.99,
-      "seller": "PossibleStore"
+      "cur": "EUR",
+      "price": 14.98,
+      "seller": "Nextuin"
      },
      {
-      "cur": "USD",
-      "price": 16.63,
-      "seller": "Nextuin"
+      "cur": "EUR",
+      "price": 14.99,
+      "seller": "Wise Choice"
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T15:10:58+00:00"
+    "when": "2026-12-29T15:20:57+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-29T15:10:58+00:00"
+  "when": "2026-12-29T15:20:57+00:00"
  },
  "upskill_blocked": 253,
  "upskill_debug": {
