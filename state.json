@@ -105,33 +105,33 @@
   },
   "products": {
    "cp2077": {
-    "currency": "EUR",
+    "currency": "USD",
     "eur": 13.95,
-    "last": 13.95,
+    "last": 15.52,
     "offers": [
      {
-      "cur": "EUR",
-      "price": 14.43,
-      "seller": "Nextuin"
-     },
-     {
-      "cur": "EUR",
-      "price": 13.95,
+      "cur": "USD",
+      "price": 15.52,
       "seller": "VSS GAME"
      },
      {
-      "cur": "EUR",
-      "price": 13.96,
+      "cur": "USD",
+      "price": 15.53,
       "seller": "PossibleStore"
      },
      {
-      "cur": "EUR",
-      "price": 14.33,
+      "cur": "USD",
+      "price": 15.94,
       "seller": "KENTO"
+     },
+     {
+      "cur": "USD",
+      "price": 16.05,
+      "seller": "Nextuin"
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T03:50:52+00:00"
+    "when": "2026-12-29T04:11:00+00:00"
    },
    "cp2077_eu": {
     "currency": "USD",
@@ -165,51 +165,11 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T03:50:52+00:00"
+    "when": "2026-12-29T04:11:00+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-29T03:50:52+00:00"
- },
- "kinguin_debug_cp2077": {
-  "attempts": [
-   {
-    "name": "reader",
-    "offers": [],
-    "size": 176,
-    "status": 401,
-    "text": "AuthenticationRequiredError: You have been blocked from performing anonymous queries: suspicious activities were observed previously from your IP address. Please authenticate."
-   },
-   {
-    "name": "direct",
-    "offers": [],
-    "size": 434,
-    "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;9377d917&#46;1798516895&#46;1c2abc2c https&#58;&#47;&#47;errors&#46;edgesuite&#"
-   }
-  ],
-  "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-29T04:01:35+00:00"
- },
- "kinguin_debug_cp2077_eu": {
-  "attempts": [
-   {
-    "name": "reader",
-    "offers": [],
-    "size": 176,
-    "status": 401,
-    "text": "AuthenticationRequiredError: You have been blocked from performing anonymous queries: suspicious activities were observed previously from your IP address. Please authenticate."
-   },
-   {
-    "name": "direct",
-    "offers": [],
-    "size": 441,
-    "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64252&#47;cyberpunk&#45;2077&#45;eu&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;9377d917&#46;1798516898&#46;1c2ae9b3 https&#58;&#47;&#47;errors&#46;edge"
-   }
-  ],
-  "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-29T04:01:35+00:00"
+  "when": "2026-12-29T04:11:00+00:00"
  },
  "upskill_blocked": 247,
  "upskill_debug": {
