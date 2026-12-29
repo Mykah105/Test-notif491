@@ -199,11 +199,11 @@
     "offers": [],
     "size": 434,
     "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;1e623417&#46;1798564263&#46;39adba8b https&#58;&#47;&#47;errors&#46;edgesuite&#"
+    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;8ff7d517&#46;1798564878&#46;444b492b https&#58;&#47;&#47;errors&#46;edgesuite&#"
    }
   ],
   "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-29T17:11:02+00:00"
+  "when": "2026-12-29T17:21:17+00:00"
  },
  "kinguin_debug_cp2077_eu": {
   "attempts": [
@@ -217,20 +217,20 @@
    {
     "name": "direct",
     "offers": [],
-    "size": 439,
+    "size": 441,
     "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64252&#47;cyberpunk&#45;2077&#45;eu&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;4623417&#46;1798564266&#46;6038c213 https&#58;&#47;&#47;errors&#46;edges"
+    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64252&#47;cyberpunk&#45;2077&#45;eu&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;8ff7d517&#46;1798564881&#46;444b8078 https&#58;&#47;&#47;errors&#46;edge"
    }
   ],
   "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-29T17:11:02+00:00"
+  "when": "2026-12-29T17:21:17+00:00"
  },
- "upskill_blocked": 255,
+ "upskill_blocked": 256,
  "upskill_debug": {
   "kind": "bot check",
-  "size": 12072,
+  "size": 12048,
   "snippet": "One moment, please... Loader Please wait while your request is being verified...",
   "status": 200,
-  "when": "2026-12-29T17:11:02+00:00"
+  "when": "2026-12-29T17:21:16+00:00"
  }
 }
