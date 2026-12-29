@@ -68,7 +68,7 @@
  "gamingbro": {
   "a-fishermans-tale-2-14087": "available",
   "back-4-blood-deluxe-edition-11141": "out",
-  "backpack-hero-13325": "out",
+  "backpack-hero-13325": "available",
   "bright-memory-infinite-14081": "out",
   "commandos-2-hd-remaster-14090": "out",
   "creatures-of-ava-14094": "available",
@@ -90,17 +90,12 @@
   "zona-origin-14077": "out"
  },
  "gamingbro_last_alert": {
-  "card": "New 1 left Jazzpunk Director\u2019s Cut Common 1 ticket Activate by 22 Jan",
-  "game": "Jazzpunk Directors Cut",
+  "card": "New 2 left Backpack Hero Common 1 ticket Activate by 27 Jan",
+  "game": "Backpack Hero",
   "kind": "restock",
-  "when": "2026-12-29T01:04:34+00:00"
+  "when": "2026-12-29T01:28:37+00:00"
  },
- "gamingbro_pending": {
-  "backpack-hero-13325": [
-   "available",
-   1
-  ]
- },
+ "gamingbro_pending": {},
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
