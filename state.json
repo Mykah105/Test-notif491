@@ -111,8 +111,8 @@
     "offers": [
      {
       "cur": "EUR",
-      "price": 13.96,
-      "seller": "PossibleStore"
+      "price": 14.43,
+      "seller": "Nextuin"
      },
      {
       "cur": "EUR",
@@ -121,17 +121,17 @@
      },
      {
       "cur": "EUR",
-      "price": 14.33,
-      "seller": "KENTO"
+      "price": 13.96,
+      "seller": "PossibleStore"
      },
      {
       "cur": "EUR",
-      "price": 14.43,
-      "seller": "Nextuin"
+      "price": 14.33,
+      "seller": "KENTO"
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T01:40:51+00:00"
+    "when": "2026-12-29T01:50:51+00:00"
    },
    "cp2077_eu": {
     "currency": "USD",
@@ -165,11 +165,11 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T01:40:51+00:00"
+    "when": "2026-12-29T01:50:51+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-29T01:40:51+00:00"
+  "when": "2026-12-29T01:50:51+00:00"
  },
  "upskill_blocked": 241,
  "upskill_debug": {
