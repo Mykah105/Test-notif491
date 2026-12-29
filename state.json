@@ -95,7 +95,12 @@
   "kind": "restock",
   "when": "2026-12-28T15:42:58+00:00"
  },
- "gamingbro_pending": {},
+ "gamingbro_pending": {
+  "jazzpunk-directors-cut-14092": [
+   "available",
+   1
+  ]
+ },
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
