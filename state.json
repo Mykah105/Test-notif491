@@ -99,39 +99,39 @@
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
-  "last": 11.16,
+  "last": 11.11,
   "limits": {
    "EUR": 11.4
   },
   "pending": [
-   11.16,
+   11.11,
    1
   ],
   "products": {
    "cp2077": {
     "currency": "EUR",
-    "eur": 12.62,
-    "last": 12.62,
+    "eur": 12.55,
+    "last": 12.55,
     "offers": [
      {
       "cur": "EUR",
-      "price": 13.75,
-      "seller": "VSS GAME"
-     },
-     {
-      "cur": "EUR",
-      "price": 12.62,
-      "seller": "KENTO"
-     },
-     {
-      "cur": "EUR",
-      "price": 12.63,
+      "price": 12.56,
       "seller": "Speedcool steam"
      },
      {
       "cur": "EUR",
-      "price": 12.64,
+      "price": 12.55,
+      "seller": "KENTO"
+     },
+     {
+      "cur": "EUR",
+      "price": 12.57,
       "seller": "Taylorstore"
+     },
+     {
+      "cur": "EUR",
+      "price": 13.75,
+      "seller": "VSS GAME"
      },
      {
       "cur": "EUR",
@@ -145,21 +145,21 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T17:41:06+00:00"
+    "when": "2026-12-29T17:50:51+00:00"
    },
    "cp2077_eu": {
     "currency": "USD",
-    "eur": 11.16,
-    "last": 12.41,
+    "eur": 11.11,
+    "last": 12.36,
     "offers": [
      {
       "cur": "USD",
-      "price": 12.41,
+      "price": 12.36,
       "seller": "KENTO"
      },
      {
       "cur": "USD",
-      "price": 12.43,
+      "price": 12.37,
       "seller": "WorldKey"
      },
      {
@@ -179,11 +179,11 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T17:41:06+00:00"
+    "when": "2026-12-29T17:50:51+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-29T17:41:06+00:00"
+  "when": "2026-12-29T17:50:51+00:00"
  },
  "upskill_blocked": 256,
  "upskill_debug": {
