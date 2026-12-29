@@ -99,64 +99,25 @@
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
-  "last": 12.59,
+  "last": 12.58,
   "limits": {
    "EUR": 12.63
   },
   "products": {
    "cp2077": {
-    "currency": "USD",
-    "eur": 13.95,
-    "last": 15.52,
-    "offers": [
-     {
-      "cur": "USD",
-      "price": 15.52,
-      "seller": "VSS GAME"
-     },
-     {
-      "cur": "USD",
-      "price": 15.53,
-      "seller": "PossibleStore"
-     },
-     {
-      "cur": "USD",
-      "price": 15.94,
-      "seller": "KENTO"
-     },
-     {
-      "cur": "USD",
-      "price": 16.05,
-      "seller": "Nextuin"
-     }
-    ],
-    "via": "reader",
-    "when": "2026-12-29T07:01:16+00:00"
-   },
-   "cp2077_eu": {
     "currency": "EUR",
-    "eur": 12.59,
-    "last": 12.59,
+    "eur": 13.95,
+    "last": 13.95,
     "offers": [
      {
       "cur": "EUR",
-      "price": 12.95,
-      "seller": "VSS GAME"
-     },
-     {
-      "cur": "EUR",
-      "price": 12.59,
-      "seller": "WorldKey"
-     },
-     {
-      "cur": "EUR",
-      "price": 12.6,
+      "price": 13.96,
       "seller": "PossibleStore"
      },
      {
       "cur": "EUR",
-      "price": 14.32,
-      "seller": "Nextuin"
+      "price": 13.95,
+      "seller": "VSS GAME"
      },
      {
       "cur": "EUR",
@@ -165,16 +126,50 @@
      },
      {
       "cur": "EUR",
-      "price": 14.99,
-      "seller": "Wise Choice"
+      "price": 14.43,
+      "seller": "Nextuin"
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T07:01:16+00:00"
+    "when": "2026-12-29T07:10:58+00:00"
+   },
+   "cp2077_eu": {
+    "currency": "USD",
+    "eur": 12.58,
+    "last": 14.0,
+    "offers": [
+     {
+      "cur": "USD",
+      "price": 14.0,
+      "seller": "WorldKey"
+     },
+     {
+      "cur": "USD",
+      "price": 14.01,
+      "seller": "PossibleStore"
+     },
+     {
+      "cur": "USD",
+      "price": 14.4,
+      "seller": "VSS GAME"
+     },
+     {
+      "cur": "USD",
+      "price": 15.93,
+      "seller": "Nextuin"
+     },
+     {
+      "cur": "USD",
+      "price": 15.94,
+      "seller": "KENTO"
+     }
+    ],
+    "via": "reader",
+    "when": "2026-12-29T07:10:58+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-29T07:01:16+00:00"
+  "when": "2026-12-29T07:10:58+00:00"
  },
  "upskill_blocked": 248,
  "upskill_debug": {
