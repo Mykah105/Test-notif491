@@ -99,49 +99,54 @@
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
-  "last": 12.59,
+  "last": 12.57,
   "limits": {
    "EUR": 12.63
   },
   "products": {
    "cp2077": {
-    "currency": "USD",
-    "eur": 13.95,
-    "last": 15.52,
+    "currency": "EUR",
+    "eur": 13.94,
+    "last": 13.94,
     "offers": [
      {
-      "cur": "USD",
-      "price": 15.52,
-      "seller": "VSS GAME"
+      "cur": "EUR",
+      "price": 14.43,
+      "seller": "Nextuin"
      },
      {
-      "cur": "USD",
-      "price": 15.53,
-      "seller": "PossibleStore"
-     },
-     {
-      "cur": "USD",
-      "price": 15.94,
+      "cur": "EUR",
+      "price": 13.94,
       "seller": "KENTO"
      },
      {
-      "cur": "USD",
-      "price": 16.05,
-      "seller": "Nextuin"
+      "cur": "EUR",
+      "price": 13.95,
+      "seller": "VSS GAME"
+     },
+     {
+      "cur": "EUR",
+      "price": 13.96,
+      "seller": "PossibleStore"
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T09:31:19+00:00"
+    "when": "2026-12-29T09:40:55+00:00"
    },
    "cp2077_eu": {
     "currency": "EUR",
-    "eur": 12.59,
-    "last": 12.59,
+    "eur": 12.57,
+    "last": 12.57,
     "offers": [
      {
       "cur": "EUR",
       "price": 12.95,
       "seller": "VSS GAME"
+     },
+     {
+      "cur": "EUR",
+      "price": 12.57,
+      "seller": "KENTO"
      },
      {
       "cur": "EUR",
@@ -155,13 +160,8 @@
      },
      {
       "cur": "EUR",
-      "price": 14.32,
+      "price": 14.98,
       "seller": "Nextuin"
-     },
-     {
-      "cur": "EUR",
-      "price": 14.33,
-      "seller": "KENTO"
      },
      {
       "cur": "EUR",
@@ -170,11 +170,11 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T09:31:19+00:00"
+    "when": "2026-12-29T09:40:55+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-29T09:31:19+00:00"
+  "when": "2026-12-29T09:40:55+00:00"
  },
  "upskill_blocked": 249,
  "upskill_debug": {
