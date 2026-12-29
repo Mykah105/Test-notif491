@@ -99,10 +99,14 @@
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
-  "last": 12.57,
+  "last": 12.55,
   "limits": {
    "EUR": 12.63
   },
+  "pending": [
+   12.55,
+   1
+  ],
   "products": {
    "cp2077": {
     "currency": "EUR",
@@ -131,12 +135,12 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T09:40:55+00:00"
+    "when": "2026-12-29T09:51:01+00:00"
    },
    "cp2077_eu": {
     "currency": "EUR",
-    "eur": 12.57,
-    "last": 12.57,
+    "eur": 12.55,
+    "last": 12.55,
     "offers": [
      {
       "cur": "EUR",
@@ -145,12 +149,12 @@
      },
      {
       "cur": "EUR",
-      "price": 12.57,
+      "price": 12.55,
       "seller": "KENTO"
      },
      {
       "cur": "EUR",
-      "price": 12.59,
+      "price": 12.56,
       "seller": "WorldKey"
      },
      {
@@ -170,11 +174,11 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T09:40:55+00:00"
+    "when": "2026-12-29T09:51:01+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-29T09:40:55+00:00"
+  "when": "2026-12-29T09:51:01+00:00"
  },
  "upskill_blocked": 249,
  "upskill_debug": {
