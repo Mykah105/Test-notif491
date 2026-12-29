@@ -97,71 +97,71 @@
  },
  "gamingbro_pending": {},
  "kinguin_cp2077": {
-  "cheapest_on": "cp2077_eu",
+  "cheapest_on": "cp2077",
   "currency": "EUR",
-  "last": 10.33,
+  "last": 11.24,
   "limits": {
    "EUR": 10.33
   },
   "products": {
    "cp2077": {
-    "currency": "EUR",
-    "eur": 11.3,
-    "last": 11.3,
+    "currency": "USD",
+    "eur": 11.24,
+    "last": 12.51,
     "offers": [
      {
-      "cur": "EUR",
-      "price": 11.31,
+      "cur": "USD",
+      "price": 12.51,
+      "seller": "KENTO"
+     },
+     {
+      "cur": "USD",
+      "price": 12.53,
       "seller": "Speedcool steam"
      },
      {
-      "cur": "EUR",
-      "price": 11.3,
-      "seller": "KENTO"
-     },
-     {
-      "cur": "EUR",
-      "price": 11.32,
+      "cur": "USD",
+      "price": 12.54,
       "seller": "Taylorstore"
      },
      {
-      "cur": "EUR",
-      "price": 13.74,
+      "cur": "USD",
+      "price": 15.26,
       "seller": "Nextuin"
      },
      {
-      "cur": "EUR",
-      "price": 13.75,
+      "cur": "USD",
+      "price": 15.27,
       "seller": "VSS GAME"
-     },
-     {
-      "cur": "EUR",
-      "price": 13.96,
-      "seller": "PossibleStore"
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T23:11:10+00:00"
+    "when": "2026-12-29T23:20:51+00:00"
    },
    "cp2077_eu": {
     "currency": "EUR",
-    "eur": 10.33,
-    "last": 10.33,
+    "eur": 12.17,
+    "last": 12.17,
     "offers": [
      {
       "cur": "EUR",
-      "price": 10.33,
-      "seller": "WorldKey"
+      "price": 12.6,
+      "seller": "PossibleStore"
      },
      {
       "cur": "EUR",
-      "price": 12.2,
+      "price": 12.17,
       "seller": "Nextuin"
      },
      {
       "cur": "EUR",
-      "price": 12.21,
+      "price": 12.18,
       "seller": "KENTO"
+     },
+     {
+      "cur": "EUR",
+      "price": 12.19,
+      "seller": "WorldKey"
      },
      {
       "cur": "EUR",
@@ -170,21 +170,16 @@
      },
      {
       "cur": "EUR",
-      "price": 12.6,
-      "seller": "PossibleStore"
-     },
-     {
-      "cur": "EUR",
       "price": 14.99,
       "seller": "Wise Choice"
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T23:11:10+00:00"
+    "when": "2026-12-29T23:20:51+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-29T23:11:10+00:00"
+  "when": "2026-12-29T23:20:51+00:00"
  },
  "upskill_blocked": 259,
  "upskill_debug": {
