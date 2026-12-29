@@ -99,33 +99,33 @@
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
-  "last": 10.36,
+  "last": 10.32,
   "limits": {
    "EUR": 10.43
   },
   "pending": [
-   10.36,
+   10.32,
    1
   ],
   "products": {
    "cp2077": {
     "currency": "EUR",
-    "eur": 11.4,
-    "last": 11.4,
+    "eur": 11.33,
+    "last": 11.33,
     "offers": [
      {
       "cur": "EUR",
-      "price": 11.41,
+      "price": 11.34,
       "seller": "Speedcool steam"
      },
      {
       "cur": "EUR",
-      "price": 11.4,
+      "price": 11.33,
       "seller": "KENTO"
      },
      {
       "cur": "EUR",
-      "price": 11.42,
+      "price": 11.35,
       "seller": "Taylorstore"
      },
      {
@@ -145,50 +145,45 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T22:51:00+00:00"
+    "when": "2026-12-29T23:01:24+00:00"
    },
    "cp2077_eu": {
-    "currency": "EUR",
-    "eur": 10.36,
-    "last": 10.36,
+    "currency": "USD",
+    "eur": 10.32,
+    "last": 11.48,
     "offers": [
      {
-      "cur": "EUR",
-      "price": 10.36,
+      "cur": "USD",
+      "price": 11.48,
       "seller": "KENTO"
      },
      {
-      "cur": "EUR",
-      "price": 10.37,
+      "cur": "USD",
+      "price": 11.49,
       "seller": "WorldKey"
      },
      {
-      "cur": "EUR",
-      "price": 12.22,
+      "cur": "USD",
+      "price": 13.57,
       "seller": "Nextuin"
      },
      {
-      "cur": "EUR",
-      "price": 12.23,
+      "cur": "USD",
+      "price": 13.58,
       "seller": "VSS GAME"
      },
      {
-      "cur": "EUR",
-      "price": 12.6,
+      "cur": "USD",
+      "price": 13.99,
       "seller": "PossibleStore"
-     },
-     {
-      "cur": "EUR",
-      "price": 14.99,
-      "seller": "Wise Choice"
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T22:51:00+00:00"
+    "when": "2026-12-29T23:01:24+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-29T22:51:00+00:00"
+  "when": "2026-12-29T23:01:24+00:00"
  },
  "upskill_blocked": 259,
  "upskill_debug": {
