@@ -101,89 +101,85 @@
   "currency": "EUR",
   "last": 11.11,
   "limits": {
-   "EUR": 11.4
+   "EUR": 11.11
   },
-  "pending": [
-   11.11,
-   1
-  ],
   "products": {
    "cp2077": {
-    "currency": "EUR",
-    "eur": 12.55,
-    "last": 12.55,
+    "currency": "USD",
+    "eur": 12.49,
+    "last": 13.9,
     "offers": [
      {
-      "cur": "EUR",
-      "price": 12.56,
+      "cur": "USD",
+      "price": 13.9,
+      "seller": "KENTO"
+     },
+     {
+      "cur": "USD",
+      "price": 13.91,
       "seller": "Speedcool steam"
      },
      {
-      "cur": "EUR",
-      "price": 12.55,
-      "seller": "KENTO"
-     },
-     {
-      "cur": "EUR",
-      "price": 12.57,
+      "cur": "USD",
+      "price": 13.92,
       "seller": "Taylorstore"
      },
      {
-      "cur": "EUR",
-      "price": 13.75,
+      "cur": "USD",
+      "price": 15.27,
       "seller": "VSS GAME"
      },
      {
-      "cur": "EUR",
-      "price": 13.96,
+      "cur": "USD",
+      "price": 15.5,
       "seller": "PossibleStore"
-     },
-     {
-      "cur": "EUR",
-      "price": 14.43,
-      "seller": "Nextuin"
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T17:50:51+00:00"
+    "when": "2026-12-29T18:01:12+00:00"
    },
    "cp2077_eu": {
-    "currency": "USD",
+    "currency": "EUR",
     "eur": 11.11,
-    "last": 12.36,
+    "last": 11.11,
     "offers": [
      {
-      "cur": "USD",
-      "price": 12.36,
+      "cur": "EUR",
+      "price": 11.11,
       "seller": "KENTO"
      },
      {
-      "cur": "USD",
-      "price": 12.37,
+      "cur": "EUR",
+      "price": 11.12,
       "seller": "WorldKey"
      },
      {
-      "cur": "USD",
-      "price": 13.58,
+      "cur": "EUR",
+      "price": 12.23,
       "seller": "VSS GAME"
      },
      {
-      "cur": "USD",
-      "price": 13.99,
+      "cur": "EUR",
+      "price": 12.6,
       "seller": "PossibleStore"
      },
      {
-      "cur": "USD",
-      "price": 16.63,
+      "cur": "EUR",
+      "price": 14.98,
       "seller": "Nextuin"
+     },
+     {
+      "cur": "EUR",
+      "price": 14.99,
+      "seller": "Wise Choice"
      }
     ],
     "via": "reader",
-    "when": "2026-12-29T17:50:51+00:00"
+    "when": "2026-12-29T18:01:12+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-29T17:50:51+00:00"
+  "when": "2026-12-29T18:01:12+00:00"
  },
  "upskill_blocked": 256,
  "upskill_debug": {
