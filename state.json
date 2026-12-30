@@ -99,58 +99,63 @@
  "kinguin_cp2077": {
   "cheapest_on": "cp2077_eu",
   "currency": "EUR",
-  "last": 11.02,
+  "last": 10.98,
   "limits": {
    "EUR": 10.19
   },
   "products": {
    "cp2077": {
-    "currency": "USD",
-    "eur": 12.93,
-    "last": 14.38,
+    "currency": "EUR",
+    "eur": 12.88,
+    "last": 12.88,
     "offers": [
      {
-      "cur": "USD",
-      "price": 14.38,
-      "seller": "KENTO"
-     },
-     {
-      "cur": "USD",
-      "price": 14.39,
-      "seller": "Speedcool steam"
-     },
-     {
-      "cur": "USD",
-      "price": 14.4,
-      "seller": "Taylorstore"
-     },
-     {
-      "cur": "USD",
-      "price": 15.26,
+      "cur": "EUR",
+      "price": 13.74,
       "seller": "Nextuin"
      },
      {
-      "cur": "USD",
-      "price": 15.27,
-      "seller": "VSS GAME"
-     }
-    ],
-    "via": "reader",
-    "when": "2026-12-30T05:51:00+00:00"
-   },
-   "cp2077_eu": {
-    "currency": "EUR",
-    "eur": 11.02,
-    "last": 11.02,
-    "offers": [
-     {
       "cur": "EUR",
-      "price": 11.02,
+      "price": 12.88,
       "seller": "KENTO"
      },
      {
       "cur": "EUR",
-      "price": 11.03,
+      "price": 12.89,
+      "seller": "Speedcool steam"
+     },
+     {
+      "cur": "EUR",
+      "price": 12.9,
+      "seller": "Taylorstore"
+     },
+     {
+      "cur": "EUR",
+      "price": 13.75,
+      "seller": "VSS GAME"
+     },
+     {
+      "cur": "EUR",
+      "price": 13.96,
+      "seller": "PossibleStore"
+     }
+    ],
+    "via": "reader",
+    "when": "2026-12-30T06:01:30+00:00"
+   },
+   "cp2077_eu": {
+    "currency": "EUR",
+    "eur": 10.98,
+    "last": 10.98,
+    "offers": [
+     {
+      "cur": "EUR",
+      "price": 10.98,
+      "seller": "KENTO"
+     },
+     {
+      "cur": "EUR",
+      "price": 10.99,
       "seller": "WorldKey"
      },
      {
@@ -175,11 +180,11 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-30T05:51:00+00:00"
+    "when": "2026-12-30T06:01:30+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-30T05:51:00+00:00"
+  "when": "2026-12-30T06:01:30+00:00"
  },
  "upskill_blocked": 266,
  "upskill_debug": {
