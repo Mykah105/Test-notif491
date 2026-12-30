@@ -99,69 +99,69 @@
  "kinguin_cp2077": {
   "cheapest_on": "cp2077",
   "currency": "EUR",
-  "last": 10.95,
+  "last": 10.94,
   "limits": {
    "EUR": 10.33
   },
   "products": {
    "cp2077": {
-    "currency": "USD",
-    "eur": 10.95,
-    "last": 12.18,
+    "currency": "EUR",
+    "eur": 10.94,
+    "last": 10.94,
     "offers": [
      {
-      "cur": "USD",
-      "price": 12.18,
-      "seller": "KENTO"
-     },
-     {
-      "cur": "USD",
-      "price": 12.19,
+      "cur": "EUR",
+      "price": 10.95,
       "seller": "Speedcool steam"
      },
      {
-      "cur": "USD",
-      "price": 12.2,
-      "seller": "Taylorstore"
-     },
-     {
-      "cur": "USD",
-      "price": 15.26,
-      "seller": "Nextuin"
-     },
-     {
-      "cur": "USD",
-      "price": 15.27,
-      "seller": "VSS GAME"
-     }
-    ],
-    "via": "reader",
-    "when": "2026-12-30T00:31:07+00:00"
-   },
-   "cp2077_eu": {
-    "currency": "EUR",
-    "eur": 11.97,
-    "last": 11.97,
-    "offers": [
-     {
       "cur": "EUR",
-      "price": 12.6,
-      "seller": "PossibleStore"
-     },
-     {
-      "cur": "EUR",
-      "price": 11.97,
+      "price": 10.94,
       "seller": "KENTO"
      },
      {
       "cur": "EUR",
-      "price": 11.98,
-      "seller": "WorldKey"
+      "price": 10.96,
+      "seller": "Taylorstore"
      },
+     {
+      "cur": "EUR",
+      "price": 13.74,
+      "seller": "Nextuin"
+     },
+     {
+      "cur": "EUR",
+      "price": 13.75,
+      "seller": "VSS GAME"
+     },
+     {
+      "cur": "EUR",
+      "price": 13.96,
+      "seller": "PossibleStore"
+     }
+    ],
+    "via": "reader",
+    "when": "2026-12-30T00:40:49+00:00"
+   },
+   "cp2077_eu": {
+    "currency": "EUR",
+    "eur": 11.93,
+    "last": 11.93,
+    "offers": [
      {
       "cur": "EUR",
       "price": 12.22,
       "seller": "Nextuin"
+     },
+     {
+      "cur": "EUR",
+      "price": 11.93,
+      "seller": "KENTO"
+     },
+     {
+      "cur": "EUR",
+      "price": 11.94,
+      "seller": "WorldKey"
      },
      {
       "cur": "EUR",
@@ -170,16 +170,21 @@
      },
      {
       "cur": "EUR",
+      "price": 12.6,
+      "seller": "PossibleStore"
+     },
+     {
+      "cur": "EUR",
       "price": 14.99,
       "seller": "Wise Choice"
      }
     ],
     "via": "reader",
-    "when": "2026-12-30T00:31:07+00:00"
+    "when": "2026-12-30T00:40:49+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-30T00:31:07+00:00"
+  "when": "2026-12-30T00:40:49+00:00"
  },
  "upskill_blocked": 260,
  "upskill_debug": {
