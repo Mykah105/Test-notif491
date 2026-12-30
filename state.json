@@ -99,73 +99,74 @@
  "kinguin_cp2077": {
   "cheapest_on": "cp2077",
   "currency": "EUR",
-  "last": 10.21,
+  "last": 10.19,
   "limits": {
-   "EUR": 10.33
+   "EUR": 10.19
   },
-  "pending": [
-   10.21,
-   1
-  ],
   "products": {
    "cp2077": {
-    "currency": "USD",
-    "eur": 10.21,
-    "last": 11.36,
+    "currency": "EUR",
+    "eur": 10.19,
+    "last": 10.19,
     "offers": [
      {
-      "cur": "USD",
-      "price": 11.36,
+      "cur": "EUR",
+      "price": 10.19,
       "seller": "Speedcool steam"
      },
      {
-      "cur": "USD",
-      "price": 11.37,
+      "cur": "EUR",
+      "price": 10.2,
       "seller": "Taylorstore"
      },
      {
-      "cur": "USD",
-      "price": 15.13,
+      "cur": "EUR",
+      "price": 13.59,
       "seller": "Nextuin"
      },
      {
-      "cur": "USD",
-      "price": 15.15,
+      "cur": "EUR",
+      "price": 13.6,
       "seller": "KENTO"
      },
      {
-      "cur": "USD",
-      "price": 15.27,
+      "cur": "EUR",
+      "price": 13.75,
       "seller": "VSS GAME"
+     },
+     {
+      "cur": "EUR",
+      "price": 13.96,
+      "seller": "PossibleStore"
      }
     ],
     "via": "reader",
-    "when": "2026-12-30T03:31:13+00:00"
+    "when": "2026-12-30T03:41:00+00:00"
    },
    "cp2077_eu": {
     "currency": "EUR",
-    "eur": 11.44,
-    "last": 11.44,
+    "eur": 11.4,
+    "last": 11.4,
     "offers": [
-     {
-      "cur": "EUR",
-      "price": 12.22,
-      "seller": "Nextuin"
-     },
-     {
-      "cur": "EUR",
-      "price": 11.44,
-      "seller": "KENTO"
-     },
-     {
-      "cur": "EUR",
-      "price": 11.45,
-      "seller": "WorldKey"
-     },
      {
       "cur": "EUR",
       "price": 12.23,
       "seller": "VSS GAME"
+     },
+     {
+      "cur": "EUR",
+      "price": 11.4,
+      "seller": "KENTO"
+     },
+     {
+      "cur": "EUR",
+      "price": 11.41,
+      "seller": "WorldKey"
+     },
+     {
+      "cur": "EUR",
+      "price": 12.59,
+      "seller": "Nextuin"
      },
      {
       "cur": "EUR",
@@ -179,11 +180,11 @@
      }
     ],
     "via": "reader",
-    "when": "2026-12-30T03:31:13+00:00"
+    "when": "2026-12-30T03:41:00+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-30T03:31:13+00:00"
+  "when": "2026-12-30T03:41:00+00:00"
  },
  "upskill_blocked": 265,
  "upskill_debug": {
