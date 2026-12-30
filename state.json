@@ -105,81 +105,81 @@
   },
   "products": {
    "cp2077": {
-    "currency": "EUR",
-    "eur": 13.08,
-    "last": 13.08,
+    "currency": "USD",
+    "eur": 13.02,
+    "last": 14.49,
     "offers": [
      {
-      "cur": "EUR",
-      "price": 13.74,
-      "seller": "Nextuin"
-     },
-     {
-      "cur": "EUR",
-      "price": 13.08,
+      "cur": "USD",
+      "price": 14.49,
       "seller": "KENTO"
      },
      {
-      "cur": "EUR",
-      "price": 13.09,
+      "cur": "USD",
+      "price": 14.5,
       "seller": "Speedcool steam"
      },
      {
-      "cur": "EUR",
-      "price": 13.1,
+      "cur": "USD",
+      "price": 14.51,
       "seller": "Taylorstore"
      },
      {
-      "cur": "EUR",
-      "price": 13.75,
-      "seller": "VSS GAME"
-     },
-     {
-      "cur": "EUR",
-      "price": 13.96,
-      "seller": "PossibleStore"
-     }
-    ],
-    "via": "reader",
-    "when": "2026-12-30T05:20:56+00:00"
-   },
-   "cp2077_eu": {
-    "currency": "USD",
-    "eur": 11.09,
-    "last": 12.34,
-    "offers": [
-     {
       "cur": "USD",
-      "price": 12.34,
-      "seller": "KENTO"
-     },
-     {
-      "cur": "USD",
-      "price": 12.35,
-      "seller": "WorldKey"
-     },
-     {
-      "cur": "USD",
-      "price": 13.57,
+      "price": 15.26,
       "seller": "Nextuin"
      },
      {
       "cur": "USD",
-      "price": 13.58,
+      "price": 15.27,
       "seller": "VSS GAME"
-     },
-     {
-      "cur": "USD",
-      "price": 13.99,
-      "seller": "PossibleStore"
      }
     ],
     "via": "reader",
-    "when": "2026-12-30T05:20:56+00:00"
+    "when": "2026-12-30T05:31:07+00:00"
+   },
+   "cp2077_eu": {
+    "currency": "EUR",
+    "eur": 11.09,
+    "last": 11.09,
+    "offers": [
+     {
+      "cur": "EUR",
+      "price": 11.09,
+      "seller": "KENTO"
+     },
+     {
+      "cur": "EUR",
+      "price": 11.1,
+      "seller": "WorldKey"
+     },
+     {
+      "cur": "EUR",
+      "price": 12.22,
+      "seller": "Nextuin"
+     },
+     {
+      "cur": "EUR",
+      "price": 12.23,
+      "seller": "VSS GAME"
+     },
+     {
+      "cur": "EUR",
+      "price": 12.6,
+      "seller": "PossibleStore"
+     },
+     {
+      "cur": "EUR",
+      "price": 14.99,
+      "seller": "Wise Choice"
+     }
+    ],
+    "via": "reader",
+    "when": "2026-12-30T05:31:07+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-30T05:20:56+00:00"
+  "when": "2026-12-30T05:31:07+00:00"
  },
  "upskill_blocked": 266,
  "upskill_debug": {
