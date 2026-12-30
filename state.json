@@ -99,132 +99,82 @@
  "kinguin_cp2077": {
   "cheapest_on": "cp2077",
   "currency": "EUR",
-  "last": 10.44,
+  "last": 10.32,
   "limits": {
    "EUR": 10.33
   },
   "products": {
    "cp2077": {
-    "currency": "EUR",
-    "eur": 10.44,
-    "last": 10.44,
+    "currency": "USD",
+    "eur": 10.32,
+    "last": 11.48,
     "offers": [
      {
-      "cur": "EUR",
-      "price": 10.45,
+      "cur": "USD",
+      "price": 11.48,
+      "seller": "KENTO"
+     },
+     {
+      "cur": "USD",
+      "price": 11.49,
       "seller": "Speedcool steam"
      },
      {
-      "cur": "EUR",
-      "price": 10.44,
-      "seller": "KENTO"
-     },
-     {
-      "cur": "EUR",
-      "price": 10.46,
+      "cur": "USD",
+      "price": 11.5,
       "seller": "Taylorstore"
      },
      {
-      "cur": "EUR",
-      "price": 13.74,
+      "cur": "USD",
+      "price": 15.26,
       "seller": "Nextuin"
      },
      {
-      "cur": "EUR",
-      "price": 13.75,
+      "cur": "USD",
+      "price": 15.27,
       "seller": "VSS GAME"
-     },
-     {
-      "cur": "EUR",
-      "price": 13.96,
-      "seller": "PossibleStore"
      }
     ],
     "via": "reader",
-    "when": "2026-12-30T02:31:08+00:00"
+    "when": "2026-12-30T02:51:05+00:00"
    },
    "cp2077_eu": {
-    "currency": "EUR",
-    "eur": 11.62,
-    "last": 11.62,
+    "currency": "USD",
+    "eur": 11.53,
+    "last": 12.83,
     "offers": [
      {
-      "cur": "EUR",
-      "price": 12.6,
-      "seller": "PossibleStore"
-     },
-     {
-      "cur": "EUR",
-      "price": 11.62,
+      "cur": "USD",
+      "price": 12.83,
       "seller": "KENTO"
      },
      {
-      "cur": "EUR",
-      "price": 11.63,
+      "cur": "USD",
+      "price": 12.84,
       "seller": "WorldKey"
      },
      {
-      "cur": "EUR",
-      "price": 12.22,
+      "cur": "USD",
+      "price": 13.57,
       "seller": "Nextuin"
      },
      {
-      "cur": "EUR",
-      "price": 12.23,
+      "cur": "USD",
+      "price": 13.58,
       "seller": "VSS GAME"
      },
      {
-      "cur": "EUR",
-      "price": 14.99,
-      "seller": "Wise Choice"
+      "cur": "USD",
+      "price": 13.99,
+      "seller": "PossibleStore"
      }
     ],
     "via": "reader",
-    "when": "2026-12-30T02:31:08+00:00"
+    "when": "2026-12-30T02:51:05+00:00"
    }
   },
   "unified": true,
-  "when": "2026-12-30T02:31:08+00:00"
- },
- "kinguin_debug_cp2077": {
-  "attempts": [
-   {
-    "name": "reader",
-    "offers": [],
-    "size": 176,
-    "status": 401,
-    "text": "AuthenticationRequiredError: You have been blocked from performing anonymous queries: suspicious activities were observed previously from your IP address. Please authenticate."
-   },
-   {
-    "name": "direct",
-    "offers": [],
-    "size": 434,
-    "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64382&#47;cyberpunk&#45;2077&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;d337cb17&#46;1798598482&#46;e4f7684d https&#58;&#47;&#47;errors&#46;edgesuite&#"
-   }
-  ],
-  "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-30T02:41:22+00:00"
- },
- "kinguin_debug_cp2077_eu": {
-  "attempts": [
-   {
-    "name": "reader",
-    "offers": [],
-    "size": 176,
-    "status": 401,
-    "text": "AuthenticationRequiredError: You have been blocked from performing anonymous queries: suspicious activities were observed previously from your IP address. Please authenticate."
-   },
-   {
-    "name": "direct",
-    "offers": [],
-    "size": 441,
-    "status": 403,
-    "text": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;kinguin&#46;net&#47;category&#47;64252&#47;cyberpunk&#45;2077&#45;eu&#45;steam&#45;altergift\" on this server. Reference&#32;&#35;18&#46;cb37cb17&#46;1798598485&#46;45e492cf https&#58;&#47;&#47;errors&#46;edge"
-   }
-  ],
-  "tried": "reader: HTTP 401; direct: HTTP 403",
-  "when": "2026-12-30T02:41:22+00:00"
+  "when": "2026-12-30T02:51:05+00:00"
  },
  "upskill_blocked": 264,
  "upskill_debug": {
